@@ -113,7 +113,7 @@ ROTATION_MIN_GAMES = 3
 PROXY_MPG = 20.0
 
 #: the rule's availability gate, in points of home margin (`bets.GATE_MIN`)
-GATE_MIN = 0.5
+GATE_MIN = 0.1
 
 #: five floor slots; `net_impact` is per-slot points per 100 possessions
 SLOTS = 5.0

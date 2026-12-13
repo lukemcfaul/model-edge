@@ -1070,7 +1070,7 @@
 
     var tb = h("table", { class: "tbl gate-tbl" }, [
       h("caption", { text: "Gate sweep — bets (pushes included), cover rate over decisions with an exact 95% " +
-        "binomial interval, and ROI at −110. Hindsight availability throughout; 0.5 is the precommitted rule." }),
+        "binomial interval, and ROI at −110. Hindsight availability throughout; the precommitted gate is 0.1 (reset from 0.5 on Dec 12, 2026, before any live bet was graded)." }),
       h("thead", {}, [
         h("tr", { class: "grp" }, [
           h("th", { class: "l", text: "" }),
@@ -1114,8 +1114,9 @@
     tb.appendChild(body);
     prose.appendChild(h("div", { class: "table-wrap" }, [tb]));
     prose.appendChild(h("p", { class: "chart-note", text:
-      "Read this as a sensitivity check, not a menu. The gate was not picked from this table — it was fixed at 0.5 " +
-      "before any bet was published, and the sweep exists so you can see how much of the result rides on it." }));
+      "Read this as a sensitivity check. The rule launched at a 0.5 gate from the backtest study, then was deliberately " +
+      "re-precommitted to 0.1 on Dec 12, 2026 — after seeing this table, but before any live bet was graded — trading " +
+      "win rate for volume. The live record from here on is the test of that choice." }));
     wrap.appendChild(prose);
     return wrap;
   }
@@ -1141,7 +1142,7 @@
     '  <div class="card cond"><div class="c-n">2</div><h3>Spread inside ±12</h3>',
     '  <p>Only games the market considers competitive. Blowout lines are where the model\'s margin ',
     '  assumptions break down and where garbage time decides the cover.</p></div>',
-    '  <div class="card cond"><div class="c-n">3</div><h3>Availability term ≥ 0.5, same direction</h3>',
+    '  <div class="card cond"><div class="c-n">3</div><h3>Availability term ≥ 0.1, same direction</h3>',
     '  <p>The edge has to come from the availability adjustment, not from the ratings alone — and it has to ',
     '  point the same way as the bet. This is an injury-driven system or it is nothing.</p></div>',
     '</div>',

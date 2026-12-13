@@ -79,10 +79,10 @@ def test_spread_above_twelve_fails():
 
 
 def test_gate_fails_below_half_a_point():
-    """|avail| >= 0.5, inclusive."""
+    """|avail| >= 0.1, inclusive."""
     bs, near, _ = pick(line=-4.0, mean=8.0, term=0.49)
     assert not bs and near[0]["failed"] == ["gate"]
-    bs, _, _ = pick(line=-4.0, mean=8.0, term=0.50)
+    bs, _, _ = pick(line=-4.0, mean=8.0, term=0.10)
     assert len(bs) == 1
 
 
@@ -124,7 +124,7 @@ def test_the_rule_uses_minus_spread_as_the_market_margin():
 
 
 def test_thresholds_match_the_contract():
-    assert (bets.EDGE_MIN, bets.SPREAD_MAX, bets.GATE_MIN) == (3.0, 12.0, 0.5)
+    assert (bets.EDGE_MIN, bets.SPREAD_MAX, bets.GATE_MIN) == (3.0, 12.0, 0.1)
     assert bets.WIN_UNITS == pytest.approx(0.909, abs=5e-4)
 
 

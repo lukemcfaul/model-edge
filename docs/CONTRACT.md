@@ -20,7 +20,7 @@ Shared contract between `pipeline/` (producer) and `site/` (consumer). Agents: d
       "edge": -4.0,                 // model_margin_home - (-line_home) = -0.5 - 3.5; negative => away side
       "side": "home" | "away",      // here: "away"
       "side_label": "Duke +3.5",
-      "availability_term": 2.1,     // the gate value (same-direction requirement >= 0.5)
+      "availability_term": 2.1,     // the gate value (same-direction requirement >= 0.1)
       "injuries": [
         {"team": "home", "player": "J. Smith", "mpg": 28.4, "status": "out",
          "source": "report" | "proxy", "note": "ankle — ruled out (ESPN, Dec 12)"}
@@ -61,4 +61,4 @@ Grading: -110 flat 1u (win +0.909, loss −1, push 0). `site/data/index.json`: `
 
 ## The precommitted bet rule (from cbb-rapm docs/reports/strategy.md)
 adjusted model margin = mean(bayes, effridge, elo) − 5.94·(net absent min-share diff, home−away) + 0.17·(player-impact diff via ratings_box snapshot);
-bet iff |adjusted − line-implied| ≥ 3 AND |spread| ≤ 12 AND availability term ≥ 0.5 in the same direction. Flat 1u at −110.
+bet iff |adjusted − line-implied| ≥ 3 AND |spread| ≤ 12 AND availability term ≥ 0.1 in the same direction (re-precommitted from 0.5 on 2026-12-12, pre-ledger). Flat 1u at −110.

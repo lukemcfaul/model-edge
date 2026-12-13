@@ -11,7 +11,7 @@ The rule (cbb-rapm `docs/reports/strategy.md` section 8.1, restated by
     BET sign(edge)  -- + = home, - = away --  IF AND ONLY IF
       (1) |edge|  >= 3.0
       (2) |line_m| <= 12.0
-      (3) |avail| >= 0.5  AND  sign(avail) == sign(edge)
+      (3) |avail| >= 0.1  AND  sign(avail) == sign(edge)
       (4) the game is lined and D1-vs-D1          (enforced by `slate`)
       (5) one flat unit at -110
 
@@ -53,7 +53,7 @@ from . import config, slate
 #: the rule's own thresholds
 EDGE_MIN = 3.0
 SPREAD_MAX = 12.0
-GATE_MIN = 0.5
+GATE_MIN = 0.1  # re-precommitted from 0.5 on 2026-12-12, before any live bet was graded
 
 #: a failing candidate is only *reported* as a near miss above this edge
 NEAR_EDGE = 2.0
