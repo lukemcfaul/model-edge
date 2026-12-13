@@ -78,9 +78,9 @@ def test_spread_above_twelve_fails():
     assert len(bs) == 1
 
 
-def test_gate_fails_below_half_a_point():
+def test_gate_fails_below_threshold():
     """|avail| >= 0.1, inclusive."""
-    bs, near, _ = pick(line=-4.0, mean=8.0, term=0.49)
+    bs, near, _ = pick(line=-4.0, mean=8.0, term=0.09)
     assert not bs and near[0]["failed"] == ["gate"]
     bs, _, _ = pick(line=-4.0, mean=8.0, term=0.10)
     assert len(bs) == 1

@@ -12,7 +12,7 @@
   var qs = new URLSearchParams(location.search);
   var DEV = qs.get("dev") === "1";
   var ROOT = DEV ? "./dev-data/" : "./data/";
-  var GATE = 3, AVAIL_GATE = 0.5;
+  var GATE = 3, AVAIL_GATE = 0.1;
 
   var state = {
     index: null,      // {days:[...]}
@@ -461,20 +461,20 @@
         h("span", { text: "Availability term" }),
         h("span", {}, [
           h("b", { text: t === null ? "—" : num(t, 1) }),
-          h("span", { text: short ? " · below the 0.5 gate" : " · clears the 0.5 gate" })
+          h("span", { text: short ? " · below the 0.1 gate" : " · clears the 0.1 gate" })
         ])
       ]),
       h("div", {
         class: "meter-track", role: "img",
         "aria-label": "Availability term " + (t === null ? "unknown" : num(t, 1)) +
-                      " against a gate of 0.5" + (short ? " — below the gate" : " — clears the gate")
+                      " against a gate of 0.1" + (short ? " — below the gate" : " — clears the gate")
       }, [
         h("div", { class: "meter-fill" + (short ? " is-short" : ""), style: "width:" + pct + "%" }),
-        h("div", { class: "meter-tick", style: "left:" + ((AVAIL_GATE / 3) * 100) + "%", title: "0.5 gate" })
+        h("div", { class: "meter-tick", style: "left:" + ((AVAIL_GATE / 3) * 100) + "%", title: "0.1 gate" })
       ]),
       h("div", { class: "meter-foot" }, [
         h("span", { text: "0" }),
-        h("span", { text: "gate 0.5" }),
+        h("span", { text: "gate 0.1" }),
         h("span", { text: "3.0+" })
       ])
     ]);
@@ -563,7 +563,7 @@
   var FAIL_WORDS = {
     "edge<3": "Edge under 3.0 points",
     "spread>12": "Spread outside ±12",
-    "gate": "Availability term under 0.5"
+    "gate": "Availability term under 0.1"
   };
   function nearMisses(list) {
     var d = h("details", { class: "almost" });
@@ -1036,7 +1036,7 @@
 
     var prose = h("div", { class: "card card-pad" }, [
       h("p", { class: "sub", html:
-        'The rule demands an availability term of at least <strong>0.5</strong>, pointing the same way as the bet. ' +
+        'The rule demands an availability term of at least <strong>0.1</strong>, pointing the same way as the bet. ' +
         'That one threshold is the whole thesis — it is what makes this an injury system rather than a ratings ' +
         'system. Below it is swept from <strong>0</strong> (take every 3-point edge, injuries or not) up to ' +
         '<strong>1.5</strong> (only loud absences), with the edge and spread filters left exactly where the rule ' +
@@ -1044,7 +1044,7 @@
         '2024–27 single-book era, where the line data looks like what the site actually gets now.' }),
       h("p", { class: "sub", html:
         'At gate 0 the system is a plain model-versus-market bet and it does not clear break-even live. The first ' +
-        'notch of a gate is where almost all of the result appears. Past 0.5 the measured rate keeps climbing — but ' +
+        'notch of a gate is where almost all of the result appears. Past the gate the measured rate keeps climbing — but ' +
         'so does the width of the interval, and the rows above 1.0 are a few dozen bets, which is no evidence at ' +
         'all. Worse, the gate is read off <strong>hindsight availability</strong>: a louder gate means a louder ' +
         'piece of information the site will not have at bet time, so the top rows are where this table is most ' +
