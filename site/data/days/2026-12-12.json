@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-13T00:48:38Z",
+ "generated_at": "2026-12-13T01:52:35Z",
  "injury_mode": "proxy_only",
  "bets": [],
  "near_misses": [
@@ -10,13 +10,13 @@
    "away": {
     "team_id": 2250,
     "name": "Gonzaga",
-    "conf": null,
+    "conf": "Pac-12",
     "rank": null
    },
    "home": {
     "team_id": 156,
     "name": "Creighton",
-    "conf": null,
+    "conf": "Big East",
     "rank": null
    },
    "line_home": -1.5,
@@ -37,13 +37,13 @@
    "away": {
     "team_id": 2541,
     "name": "Santa Clara",
-    "conf": null,
+    "conf": "WCC",
     "rank": null
    },
    "home": {
     "team_id": 93,
     "name": "Murray St",
-    "conf": null,
+    "conf": "MVC",
     "rank": null
    },
    "line_home": -4.5,
@@ -81,13 +81,13 @@
    "away": {
     "team_id": 2545,
     "name": "SE Louisiana",
-    "conf": null,
+    "conf": "Southland",
     "rank": null
    },
    "home": {
     "team_id": 62,
     "name": "Hawai'i",
-    "conf": null,
+    "conf": "Mountain West",
     "rank": null
    },
    "line_home": -11.5,
@@ -102,69 +102,13 @@
     "edge<3",
     "gate"
    ]
-  },
-  {
-   "game_id": 401920957,
-   "tip_et": "2026-12-12T20:00:00-05:00",
-   "away": {
-    "team_id": 79,
-    "name": "S Illinois",
-    "conf": null,
-    "rank": null
-   },
-   "home": {
-    "team_id": 2031,
-    "name": "Little Rock",
-    "conf": null,
-    "rank": null
-   },
-   "line_home": 3.5,
-   "book": "consensus(9)",
-   "model_margin_home": -5.74,
-   "edge": -2.24,
-   "side": "away",
-   "side_label": "S Illinois -3.5",
-   "availability_term": 0.0,
-   "injuries": [],
-   "failed": [
-    "edge<3",
-    "gate"
-   ]
-  },
-  {
-   "game_id": 401924747,
-   "tip_et": "2026-12-12T20:00:00-05:00",
-   "away": {
-    "team_id": 43,
-    "name": "Yale",
-    "conf": null,
-    "rank": null
-   },
-   "home": {
-    "team_id": 2540,
-    "name": "Santa Barbara",
-    "conf": null,
-    "rank": null
-   },
-   "line_home": -7.5,
-   "book": "consensus(9)",
-   "model_margin_home": 5.44,
-   "edge": -2.06,
-   "side": "away",
-   "side_label": "Yale +7.5",
-   "availability_term": 0.0,
-   "injuries": [],
-   "failed": [
-    "edge<3",
-    "gate"
-   ]
   }
  ],
  "slate_size": 102,
- "candidates": 10,
+ "candidates": 6,
  "meta": {
   "slate": {
-   "pre_tip": 15,
+   "pre_tip": 10,
    "lined": 27,
    "odds": {
     "odds_games": 41,
@@ -209,28 +153,24 @@
     2027
    ],
    "train_games": 24609,
-   "priced": 10,
+   "priced": 6,
    "timings_s": {
-    "bayes": 1.1,
+    "bayes": 1.2,
     "effridge": 0.4,
     "elo": 0.1
    }
   },
   "availability": {
    "report_checked": [],
-   "players_out": 8,
+   "players_out": 7,
    "gate_cleared": 1
   },
   "selection": {
    "unpriced": 0,
-   "failed": 10,
-   "failed_no_edge": 5
+   "failed": 6,
+   "failed_no_edge": 3
   },
-  "quota": {
-   "remaining": "491",
-   "last": "1",
-   "used": "9"
-  },
-  "runtime_s": 8.7
+  "quota": {},
+  "runtime_s": 4.3
  }
 }
