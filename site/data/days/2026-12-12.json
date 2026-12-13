@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-13T01:52:35Z",
+ "generated_at": "2026-12-13T02:13:17Z",
  "injury_mode": "proxy_only",
  "bets": [],
  "near_misses": [
@@ -105,10 +105,10 @@
   }
  ],
  "slate_size": 102,
- "candidates": 6,
+ "candidates": 4,
  "meta": {
   "slate": {
-   "pre_tip": 10,
+   "pre_tip": 7,
    "lined": 27,
    "odds": {
     "odds_games": 41,
@@ -153,24 +153,24 @@
     2027
    ],
    "train_games": 24609,
-   "priced": 6,
+   "priced": 4,
    "timings_s": {
-    "bayes": 1.2,
-    "effridge": 0.4,
-    "elo": 0.1
+    "bayes": 1.7,
+    "effridge": 0.6,
+    "elo": 0.2
    }
   },
   "availability": {
    "report_checked": [],
-   "players_out": 7,
-   "gate_cleared": 1
+   "players_out": 3,
+   "gate_cleared": 0
   },
   "selection": {
    "unpriced": 0,
-   "failed": 6,
-   "failed_no_edge": 3
+   "failed": 4,
+   "failed_no_edge": 1
   },
   "quota": {},
-  "runtime_s": 4.3
+  "runtime_s": 5.1
  }
 }
