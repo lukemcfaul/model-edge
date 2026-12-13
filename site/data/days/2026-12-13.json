@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T19:43:03Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401917572,
+   "tip_et": "2026-12-13T16:00:00-05:00",
+   "away": {
+    "team_id": 331,
+    "name": "E Washington",
+    "conf": "Big Sky",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2501,
+    "name": "Portland",
+    "conf": "WCC",
+    "rank": null
+   },
+   "line_home": -3.5,
+   "book": "consensus(9)",
+   "model_margin_home": 6.22,
+   "edge": 2.72,
+   "side": "home",
+   "side_label": "Portland -3.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921705,
+   "tip_et": "2026-12-13T15:30:00-05:00",
+   "away": {
+    "team_id": 99,
+    "name": "LSU",
+    "conf": "SEC",
+    "rank": 14
+   },
+   "home": {
+    "team_id": 248,
+    "name": "Houston",
+    "conf": "Big 12",
+    "rank": 1
+   },
+   "line_home": -11.0,
+   "book": "consensus(9)",
+   "model_margin_home": 13.45,
+   "edge": 2.45,
+   "side": "home",
+   "side_label": "Houston -11",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920352,
+   "tip_et": "2026-12-13T17:00:00-05:00",
+   "away": {
+    "team_id": 2492,
+    "name": "Pepperdine",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 16,
+    "name": "Sacramento St",
+    "conf": "Big West",
+    "rank": null
+   },
+   "line_home": 3.5,
+   "book": "consensus(9)",
+   "model_margin_home": -1.17,
+   "edge": 2.33,
+   "side": "home",
+   "side_label": "Sacramento St +3.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921890,
+   "tip_et": "2026-12-13T20:00:00-05:00",
+   "away": {
+    "team_id": 26,
+    "name": "UCLA",
+    "conf": "Big Ten",
+    "rank": 12
+   },
+   "home": {
+    "team_id": 264,
+    "name": "Washington",
+    "conf": "Big Ten",
+    "rank": null
+   },
+   "line_home": 9.5,
+   "book": "consensus(9)",
+   "model_margin_home": -11.52,
+   "edge": -2.02,
+   "side": "away",
+   "side_label": "UCLA -9.5",
+   "availability_term": -0.72,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Tayshawn Comer",
+     "mpg": 27.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 27.5 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Wesley Yates III",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.0 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  },
+  {
+   "game_id": 401927376,
+   "tip_et": "2026-12-13T17:00:00-05:00",
+   "away": {
+    "team_id": 2449,
+    "name": "N Dakota St",
+    "conf": "Summit",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2287,
+    "name": "Illinois St",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": -13.5,
+   "book": "consensus(9)",
+   "model_margin_home": 11.49,
+   "edge": -2.01,
+   "side": "away",
+   "side_label": "N Dakota St +13.5",
+   "availability_term": -0.86,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Malik Messina-Moore",
+     "mpg": 30.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 30.9 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Andy Stefonowicz",
+     "mpg": 26.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 26.3 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Demarion Burch",
+     "mpg": 21.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.5 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "spread>12"
+   ]
+  }
+ ],
+ "slate_size": 36,
+ "candidates": 13,
+ "meta": {
+  "slate": {
+   "pre_tip": 24,
+   "lined": 23,
+   "odds": {
+    "odds_games": 37,
+    "matched": 23,
+    "flipped": 1,
+    "unmatched_name": 11,
+    "no_espn_game": 2,
+    "off_date": 0,
+    "how": {
+     "exact": 44,
+     "fuzzy": 2
+    },
+    "unmatched": [
+     "American Eagles",
+     "Appalachian St Mountaineers",
+     "Grambling St Tigers"
+    ],
+    "unmatched_name_today": 3
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24700,
+   "priced": 13,
+   "timings_s": {
+    "bayes": 1.0,
+    "effridge": 0.4,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 11,
+   "gate_cleared": 4
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 13,
+   "failed_no_edge": 8
+  },
+  "quota": {
+   "remaining": "490",
+   "last": "1",
+   "used": "10"
+  },
+  "runtime_s": 4.6
+ }
+}
