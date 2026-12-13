@@ -1,0 +1,162 @@
+{
+ "date": "2026-11-28",
+ "generated_at": "2026-11-28T13:38:00Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401754028,
+   "tip_et": "2026-11-28T22:00:00-05:00",
+   "away": {
+    "team_id": 2,
+    "name": "Auburn",
+    "conf": "SEC",
+    "rank": 15
+   },
+   "home": {
+    "team_id": 2509,
+    "name": "Purdue",
+    "conf": "Big Ten",
+    "rank": 6
+   },
+   "line_home": -1.5,
+   "book": "betmgm",
+   "model_margin_home": -4.6,
+   "edge": -6.1,
+   "side": "away",
+   "side_label": "Auburn +1.5",
+   "availability_term": 2.7,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "J. Thompson",
+     "mpg": 19.9,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Nov 27)"
+    },
+    {
+     "team": "home",
+     "player": "A. Brooks",
+     "mpg": 15.3,
+     "status": "out",
+     "source": "report",
+     "note": "hamstring \u2014 out 2 weeks (ESPN, Nov 27)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754035,
+   "tip_et": "2026-11-28T19:00:00-05:00",
+   "away": {
+    "team_id": 2110,
+    "name": "Troy",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "home": {
+    "team_id": 239,
+    "name": "Baylor",
+    "conf": "Big 12",
+    "rank": 16
+   },
+   "line_home": 9.5,
+   "book": "betmgm",
+   "model_margin_home": -12.8,
+   "edge": -3.3,
+   "side": "away",
+   "side_label": "Troy -9.5",
+   "availability_term": 1.9,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "R. Carter",
+     "mpg": 29.9,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 26 min in last game (Nov 27) \u2014 treated available"
+    }
+   ]
+  },
+  {
+   "game_id": 401754042,
+   "tip_et": "2026-11-28T19:00:00-05:00",
+   "away": {
+    "team_id": 2752,
+    "name": "Saint Mary's",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2579,
+    "name": "South Carolina",
+    "conf": "SEC",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "caesars",
+   "model_margin_home": -0.4,
+   "edge": -6.9,
+   "side": "away",
+   "side_label": "Saint Mary's +6.5",
+   "availability_term": 0.7,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "M. Okonkwo",
+     "mpg": 12.9,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 24 min in last game (Nov 27) \u2014 treated available"
+    },
+    {
+     "team": "home",
+     "player": "R. Harper",
+     "mpg": 16.9,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 20 min in last game (Nov 27) \u2014 treated available"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401754049,
+   "tip_et": "2026-11-28T19:00:00-05:00",
+   "away": {
+    "team_id": 2132,
+    "name": "Cincinnati",
+    "conf": "Big 12",
+    "rank": null
+   },
+   "home": {
+    "team_id": 150,
+    "name": "Duke",
+    "conf": "ACC",
+    "rank": 2
+   },
+   "line_home": -16.5,
+   "book": "draftkings",
+   "model_margin_home": 21.6,
+   "edge": 5.1,
+   "side": "home",
+   "side_label": "Duke -16.5",
+   "availability_term": 1.7,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "B. Brooks",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "report",
+     "note": "hamstring \u2014 out 2 weeks (ESPN, Nov 27)"
+    }
+   ],
+   "failed": [
+    "spread>12"
+   ]
+  }
+ ],
+ "slate_size": 62,
+ "candidates": 8
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Edge</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light; --bg:#f1f0fa; --fg:#14121c; --mut:#4e4b5c; --ac:#4132b8; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --bg:#100e16; --fg:#f6f5fb; --mut:#b9b6ca; --ac:#b6abfb; }
+  }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem;
+    background: var(--bg); color: var(--fg);
+    font-family: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 36rem; text-align: center; }
+  h1 { font-size: 1.6rem; letter-spacing: -.02em; margin: 0 0 .5rem; }
+  p { color: var(--mut); margin: 0 0 1rem; }
+  a { color: var(--ac); font-weight: 600; }
+</style>
+<script>
+/* GitHub Pages serves this file for any missing path under the project subpath.
+   The app is hash-routed, so send everything back to the site root, promoting a
+   known view segment (/model-edge/record -> /model-edge/#/record) and keeping
+   any query string. Works at a project subpath or at a domain root. */
+(function () {
+  var views = { today: 1, record: 1, method: 1 };
+  var seg = location.pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+  var base = seg.length > 1 ? "/" + seg[0] + "/" : "/";
+  var tail = seg.length > 1 ? seg[1] : seg[0];
+  var hash = location.hash || (views[tail] ? "#/" + tail : "#/today");
+  location.replace(base + location.search + hash);
+})();
+</script>
+</head>
+<body>
+<main>
+  <h1>Taking you back to Model Edge</h1>
+  <p>That address does not exist on this site. If nothing happens in a moment, use the link.</p>
+  <p><a href="/model-edge/">Go to Model Edge</a></p>
+</main>
+</body>
+</html>

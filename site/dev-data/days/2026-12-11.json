@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T13:40:00Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401755980,
+   "tip_et": "2026-12-11T19:00:00-05:00",
+   "away": {
+    "team_id": 52,
+    "name": "Florida State",
+    "conf": "ACC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2579,
+    "name": "South Carolina",
+    "conf": "SEC",
+    "rank": null
+   },
+   "line_home": -4.5,
+   "book": "draftkings",
+   "model_margin_home": 9.0,
+   "edge": 4.5,
+   "side": "home",
+   "side_label": "South Carolina -4.5",
+   "availability_term": 0.4,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "R. Brooks",
+     "mpg": 25.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 25.5 mpg and 0 min in last game (Dec 10) \u2014 proxied OUT"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401755991,
+   "tip_et": "2026-12-11T20:00:00-05:00",
+   "away": {
+    "team_id": 2116,
+    "name": "UAB",
+    "conf": "AAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2440,
+    "name": "Northern Iowa",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": 15.5,
+   "book": "betmgm",
+   "model_margin_home": -20.0,
+   "edge": -4.5,
+   "side": "away",
+   "side_label": "UAB -15.5",
+   "availability_term": 1.9,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "D. Sanders",
+     "mpg": 28.0,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Dec 10)"
+    }
+   ],
+   "failed": [
+    "spread>12"
+   ]
+  }
+ ],
+ "slate_size": 41,
+ "candidates": 9
+}

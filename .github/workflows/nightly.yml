@@ -1,0 +1,91 @@
+name: Nightly bets
+
+on:
+  schedule:
+    - cron: "30 13 * * *"   # 8:30a ET (13:30 UTC; 9:30a during DST — acceptable)
+  workflow_dispatch:
+    inputs:
+      proxy_only:
+        description: "Skip the Sonnet injury desk"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  bets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone model stack (cbb-rapm)
+        run: git clone --depth 1 https://github.com/lukemcfaul/cbb-rapm.git ../cbb-rapm
+
+      - name: Fetch lake overlay (release asset)
+        run: |
+          curl -sL -o /tmp/overlay.tar.gz \
+            https://github.com/lukemcfaul/cbb-rapm/releases/download/data-overlay-v1/lake-overlay.tar.gz
+          mkdir -p ../cbb-rapm/data/mbb/raw
+          tar -xzf /tmp/overlay.tar.gz -C ../cbb-rapm/data/mbb/raw
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest tests/ -q
+
+      - name: Restore model data cache
+        uses: actions/cache@v4
+        with:
+          path: .data
+          key: model-data-${{ github.run_id }}
+          restore-keys: model-data-
+
+      - name: Install Claude Code CLI
+        if: ${{ !inputs.proxy_only }}
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Run nightly pipeline
+        env:
+          THEODDS_API_KEY: ${{ secrets.THEODDS_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CBB_RAPM_PATH: ../cbb-rapm
+          MODEL_EDGE_DATA: .data
+        run: |
+          python -m pipeline.run_nightly ${{ inputs.proxy_only && '--proxy-only' || '' }}
+
+      - name: Commit day data + ledger
+        run: |
+          git config user.name "model-edge-bot"
+          git config user.email "noreply@github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Nightly data $(date -u +%F)"
+          git push
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: bets
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

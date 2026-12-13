@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T13:38:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401754084,
+   "tip_et": "2026-12-01T21:00:00-05:00",
+   "away": {
+    "team_id": 2116,
+    "name": "UAB",
+    "conf": "AAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2110,
+    "name": "Troy",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "line_home": -2.5,
+   "book": "betmgm",
+   "model_margin_home": -3.7,
+   "edge": -6.2,
+   "side": "away",
+   "side_label": "UAB +2.5",
+   "availability_term": 1.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "M. Diallo",
+     "mpg": 26.8,
+     "status": "out",
+     "source": "report",
+     "note": "hamstring \u2014 out 2 weeks (ESPN, Nov 30)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754091,
+   "tip_et": "2026-12-01T19:00:00-05:00",
+   "away": {
+    "team_id": 153,
+    "name": "North Carolina",
+    "conf": "ACC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 333,
+    "name": "Alabama",
+    "conf": "SEC",
+    "rank": 8
+   },
+   "line_home": -9.5,
+   "book": "betmgm",
+   "model_margin_home": 4.4,
+   "edge": -5.1,
+   "side": "away",
+   "side_label": "North Carolina +9.5",
+   "availability_term": 0.9,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "J. Kovacic",
+     "mpg": 20.0,
+     "status": "doubtful",
+     "source": "report",
+     "note": "back spasms \u2014 doubtful (ESPN, Nov 30)"
+    },
+    {
+     "team": "away",
+     "player": "J. Harper",
+     "mpg": 12.3,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Nov 30)"
+    },
+    {
+     "team": "away",
+     "player": "R. Nowak",
+     "mpg": 17.0,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 23 min in last game (Nov 30) \u2014 treated available"
+    }
+   ]
+  },
+  {
+   "game_id": 401754098,
+   "tip_et": "2026-12-01T22:00:00-05:00",
+   "away": {
+    "team_id": 2086,
+    "name": "Butler",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2579,
+    "name": "South Carolina",
+    "conf": "SEC",
+    "rank": null
+   },
+   "line_home": -9.5,
+   "book": "fanduel",
+   "model_margin_home": 6.0,
+   "edge": -3.5,
+   "side": "away",
+   "side_label": "Butler +9.5",
+   "availability_term": 0.7,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "T. Osei",
+     "mpg": 15.0,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 28 min in last game (Nov 30) \u2014 treated available"
+    },
+    {
+     "team": "away",
+     "player": "R. Ivey",
+     "mpg": 13.3,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 28 min in last game (Nov 30) \u2014 treated available"
+    },
+    {
+     "team": "home",
+     "player": "J. Carter",
+     "mpg": 22.8,
+     "status": "doubtful",
+     "source": "report",
+     "note": "left knee \u2014 doubtful (coach presser, Nov 30)"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401754105,
+   "tip_et": "2026-12-01T19:00:00-05:00",
+   "away": {
+    "team_id": 127,
+    "name": "Michigan State",
+    "conf": "Big Ten",
+    "rank": 12
+   },
+   "home": {
+    "team_id": 130,
+    "name": "Michigan",
+    "conf": "Big Ten",
+    "rank": null
+   },
+   "line_home": -16.5,
+   "book": "draftkings",
+   "model_margin_home": 21.6,
+   "edge": 5.1,
+   "side": "home",
+   "side_label": "Michigan -16.5",
+   "availability_term": 1.7,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "A. Smith",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "report",
+     "note": "ankle \u2014 ruled out (ESPN, Nov 30)"
+    }
+   ],
+   "failed": [
+    "spread>12"
+   ]
+  }
+ ],
+ "slate_size": 47,
+ "candidates": 7
+}

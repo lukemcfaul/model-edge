@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T13:42:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401756123,
+   "tip_et": "2026-12-12T19:00:00-05:00",
+   "away": {
+    "team_id": 150,
+    "name": "Duke",
+    "conf": "ACC",
+    "rank": 2
+   },
+   "home": {
+    "team_id": 153,
+    "name": "North Carolina",
+    "conf": "ACC",
+    "rank": null
+   },
+   "line_home": -3.5,
+   "book": "draftkings",
+   "model_margin_home": -1.4,
+   "edge": -4.9,
+   "side": "away",
+   "side_label": "Duke +3.5",
+   "availability_term": 2.1,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "J. Smith",
+     "mpg": 31.6,
+     "status": "out",
+     "source": "report",
+     "note": "ankle \u2014 ruled out (ESPN, Dec 11)"
+    },
+    {
+     "team": "away",
+     "player": "K. Carter",
+     "mpg": 24.8,
+     "status": "questionable",
+     "source": "report",
+     "note": "foot soreness \u2014 questionable (ESPN, Dec 11)"
+    },
+    {
+     "team": "home",
+     "player": "A. Vasquez",
+     "mpg": 22.3,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 25 min in last game (Dec 11) \u2014 treated available"
+    }
+   ]
+  },
+  {
+   "game_id": 401756188,
+   "tip_et": "2026-12-12T21:00:00-05:00",
+   "away": {
+    "team_id": 248,
+    "name": "Houston",
+    "conf": "Big 12",
+    "rank": 3
+   },
+   "home": {
+    "team_id": 2132,
+    "name": "Cincinnati",
+    "conf": "Big 12",
+    "rank": null
+   },
+   "line_home": 6.5,
+   "book": "fanduel",
+   "model_margin_home": -2.0,
+   "edge": 4.5,
+   "side": "home",
+   "side_label": "Cincinnati +6.5",
+   "availability_term": 1.4,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "R. Lindqvist",
+     "mpg": 27.4,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 27.4 mpg and 0 min in last game (Dec 11) \u2014 proxied OUT"
+    },
+    {
+     "team": "home",
+     "player": "R. Marchetti",
+     "mpg": 19.2,
+     "status": "doubtful",
+     "source": "report",
+     "note": "left knee \u2014 doubtful (coach presser, Dec 11)"
+    }
+   ]
+  },
+  {
+   "game_id": 401756201,
+   "tip_et": "2026-12-12T22:00:00-05:00",
+   "away": {
+    "team_id": 2250,
+    "name": "Gonzaga",
+    "conf": "WCC",
+    "rank": 9
+   },
+   "home": {
+    "team_id": 2752,
+    "name": "Saint Mary's",
+    "conf": "WCC",
+    "rank": null
+   },
+   "line_home": 2.0,
+   "book": "betmgm",
+   "model_margin_home": -5.4,
+   "edge": -3.4,
+   "side": "away",
+   "side_label": "Gonzaga -2",
+   "availability_term": 0.8,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "R. Kovacic",
+     "mpg": 29.1,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Dec 11)"
+    },
+    {
+     "team": "away",
+     "player": "T. Carter",
+     "mpg": 21.7,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.7 mpg and 0 min in last game (Dec 11) \u2014 proxied OUT"
+    },
+    {
+     "team": "home",
+     "player": "A. Harper",
+     "mpg": 33.0,
+     "status": "probable",
+     "source": "report",
+     "note": "wrist \u2014 probable, expected to start (beat writer, Dec 11)"
+    },
+    {
+     "team": "home",
+     "player": "C. Kovacic",
+     "mpg": 11.4,
+     "status": "no_report",
+     "source": "proxy",
+     "note": "no report; played 29 min in last game (Dec 11) \u2014 treated available"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401756244,
+   "tip_et": "2026-12-12T19:00:00-05:00",
+   "away": {
+    "team_id": 2633,
+    "name": "Tennessee",
+    "conf": "SEC",
+    "rank": 4
+   },
+   "home": {
+    "team_id": 57,
+    "name": "Florida",
+    "conf": "SEC",
+    "rank": 1
+   },
+   "line_home": -8.5,
+   "book": "draftkings",
+   "model_margin_home": 11.1,
+   "edge": 2.6,
+   "side": "home",
+   "side_label": "Florida -8.5",
+   "availability_term": 1.1,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "D. Bennett",
+     "mpg": 18.9,
+     "status": "out",
+     "source": "report",
+     "note": "ankle \u2014 ruled out (ESPN, Dec 11)"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  },
+  {
+   "game_id": 401756255,
+   "tip_et": "2026-12-12T20:00:00-05:00",
+   "away": {
+    "team_id": 2509,
+    "name": "Purdue",
+    "conf": "Big Ten",
+    "rank": 6
+   },
+   "home": {
+    "team_id": 2006,
+    "name": "Akron",
+    "conf": "MAC",
+    "rank": null
+   },
+   "line_home": 18.5,
+   "book": "fanduel",
+   "model_margin_home": -32.0,
+   "edge": -13.5,
+   "side": "away",
+   "side_label": "Purdue -18.5",
+   "availability_term": 2.6,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "K. Nowak",
+     "mpg": 30.2,
+     "status": "out",
+     "source": "report",
+     "note": "hamstring \u2014 out 2 weeks (ESPN, Dec 11)"
+    }
+   ],
+   "failed": [
+    "spread>12"
+   ]
+  },
+  {
+   "game_id": 401756266,
+   "tip_et": "2026-12-12T21:00:00-05:00",
+   "away": {
+    "team_id": 41,
+    "name": "UConn",
+    "conf": "Big East",
+    "rank": 10
+   },
+   "home": {
+    "team_id": 258,
+    "name": "Villanova",
+    "conf": "Big East",
+    "rank": null
+   },
+   "line_home": 1.5,
+   "book": "caesars",
+   "model_margin_home": -4.8,
+   "edge": -3.3,
+   "side": "away",
+   "side_label": "UConn -1.5",
+   "availability_term": 0.2,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "R. Okonkwo",
+     "mpg": 26.0,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Dec 11)"
+    },
+    {
+     "team": "away",
+     "player": "L. Sanders",
+     "mpg": 20.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 20.9 mpg and 0 min in last game (Dec 11) \u2014 proxied OUT"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401756277,
+   "tip_et": "2026-12-12T22:00:00-05:00",
+   "away": {
+    "team_id": 2110,
+    "name": "Troy",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2348,
+    "name": "Ohio",
+    "conf": "MAC",
+    "rank": null
+   },
+   "line_home": -13.5,
+   "book": "draftkings",
+   "model_margin_home": 9.0,
+   "edge": -4.5,
+   "side": "away",
+   "side_label": "Troy +13.5",
+   "availability_term": 0.3,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "T. Bennett",
+     "mpg": 24.1,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 24.1 mpg and 0 min in last game (Dec 11) \u2014 proxied OUT"
+    }
+   ],
+   "failed": [
+    "spread>12",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 62,
+ "candidates": 18
+}

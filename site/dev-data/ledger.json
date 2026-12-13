@@ -1,0 +1,381 @@
+{
+ "record": {
+  "wins": 17,
+  "losses": 12,
+  "pushes": 1,
+  "units": 3.453
+ },
+ "by_season": {
+  "2027": {
+   "wins": 17,
+   "losses": 12,
+   "pushes": 1,
+   "units": 3.453
+  }
+ },
+ "bets": [
+  {
+   "date": "2026-11-27",
+   "game_id": 401754007,
+   "side_label": "Drake -1.5",
+   "line_home": -1.5,
+   "edge": 4.4,
+   "final_home": 79,
+   "final_away": 74,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-11-27",
+   "game_id": 401754014,
+   "side_label": "Villanova +11.5",
+   "line_home": -11.5,
+   "edge": -6.5,
+   "final_home": 76,
+   "final_away": 55,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-11-28",
+   "game_id": 401754028,
+   "side_label": "Auburn +1.5",
+   "line_home": -1.5,
+   "edge": -6.1,
+   "final_home": 70,
+   "final_away": 71,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-11-28",
+   "game_id": 401754035,
+   "side_label": "Troy -9.5",
+   "line_home": 9.5,
+   "edge": -3.3,
+   "final_home": 57,
+   "final_away": 71,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-11-28",
+   "game_id": 401754042,
+   "side_label": "Saint Mary's +6.5",
+   "line_home": -6.5,
+   "edge": -6.9,
+   "final_home": 80,
+   "final_away": 72,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-11-29",
+   "game_id": 401754056,
+   "side_label": "Villanova -9.5",
+   "line_home": 9.5,
+   "edge": -4.8,
+   "final_home": 72,
+   "final_away": 78,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-11-29",
+   "game_id": 401754063,
+   "side_label": "Troy +5.5",
+   "line_home": -5.5,
+   "edge": -5.5,
+   "final_home": 71,
+   "final_away": 74,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-11-30",
+   "game_id": 401754070,
+   "side_label": "Indiana +3",
+   "line_home": 3.0,
+   "edge": 7.0,
+   "final_home": 79,
+   "final_away": 82,
+   "result": "push",
+   "units": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "game_id": 401754077,
+   "side_label": "UCLA -7.5",
+   "line_home": -7.5,
+   "edge": 4.8,
+   "final_home": 72,
+   "final_away": 58,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-01",
+   "game_id": 401754084,
+   "side_label": "UAB +2.5",
+   "line_home": -2.5,
+   "edge": -6.2,
+   "final_home": 68,
+   "final_away": 64,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-01",
+   "game_id": 401754091,
+   "side_label": "North Carolina +9.5",
+   "line_home": -9.5,
+   "edge": -5.1,
+   "final_home": 82,
+   "final_away": 74,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-01",
+   "game_id": 401754098,
+   "side_label": "Butler +9.5",
+   "line_home": -9.5,
+   "edge": -3.5,
+   "final_home": 69,
+   "final_away": 60,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-02",
+   "game_id": 401754112,
+   "side_label": "Baylor -1.5",
+   "line_home": 1.5,
+   "edge": -3.5,
+   "final_home": 79,
+   "final_away": 80,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-02",
+   "game_id": 401754119,
+   "side_label": "Vanderbilt -5.5",
+   "line_home": 5.5,
+   "edge": -4.5,
+   "final_home": 64,
+   "final_away": 72,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-03",
+   "game_id": 401754133,
+   "side_label": "Michigan State -7.5",
+   "line_home": -7.5,
+   "edge": 7.1,
+   "final_home": 73,
+   "final_away": 68,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-03",
+   "game_id": 401754140,
+   "side_label": "Troy -7.5",
+   "line_home": 7.5,
+   "edge": -6.4,
+   "final_home": 70,
+   "final_away": 84,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-04",
+   "game_id": 401754154,
+   "side_label": "Michigan State +1.5",
+   "line_home": 1.5,
+   "edge": 5.7,
+   "final_home": 65,
+   "final_away": 77,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-04",
+   "game_id": 401754161,
+   "side_label": "Tennessee +7.5",
+   "line_home": 7.5,
+   "edge": 4.7,
+   "final_home": 70,
+   "final_away": 84,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-04",
+   "game_id": 401754168,
+   "side_label": "Florida -1.5",
+   "line_home": -1.5,
+   "edge": 4.0,
+   "final_home": 70,
+   "final_away": 65,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-05",
+   "game_id": 401754175,
+   "side_label": "Drake +7.5",
+   "line_home": 7.5,
+   "edge": 6.3,
+   "final_home": 67,
+   "final_away": 67,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-05",
+   "game_id": 401754182,
+   "side_label": "Duke +4.5",
+   "line_home": -4.5,
+   "edge": -5.6,
+   "final_home": 80,
+   "final_away": 79,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": 401754189,
+   "side_label": "Florida State -2.5",
+   "line_home": -2.5,
+   "edge": 3.9,
+   "final_home": 66,
+   "final_away": 73,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-06",
+   "game_id": 401754196,
+   "side_label": "Akron +6.5",
+   "line_home": -6.5,
+   "edge": -4.3,
+   "final_home": 75,
+   "final_away": 70,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": 401754210,
+   "side_label": "Gonzaga +2.5",
+   "line_home": -2.5,
+   "edge": -6.8,
+   "final_home": 79,
+   "final_away": 69,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": 401754217,
+   "side_label": "Indiana -4.5",
+   "line_home": -4.5,
+   "edge": 6.2,
+   "final_home": 83,
+   "final_away": 71,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": 401754224,
+   "side_label": "Maryland -2.5",
+   "line_home": 2.5,
+   "edge": -7.3,
+   "final_home": 59,
+   "final_away": 72,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-08",
+   "game_id": 401754238,
+   "side_label": "Akron +4.5",
+   "line_home": -4.5,
+   "edge": -7.3,
+   "final_home": 83,
+   "final_away": 69,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-08",
+   "game_id": 401754245,
+   "side_label": "Indiana -1.5",
+   "line_home": -1.5,
+   "edge": 6.6,
+   "final_home": 79,
+   "final_away": 72,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-09",
+   "game_id": 401754252,
+   "side_label": "Purdue -4.5",
+   "line_home": -4.5,
+   "edge": 6.7,
+   "final_home": 77,
+   "final_away": 83,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-09",
+   "game_id": 401754259,
+   "side_label": "Kansas +9.5",
+   "line_home": -9.5,
+   "edge": -4.9,
+   "final_home": 73,
+   "final_away": 69,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-12",
+   "game_id": 401756123,
+   "side_label": "Duke +3.5",
+   "line_home": -3.5,
+   "edge": -4.9,
+   "final_home": null,
+   "final_away": null,
+   "result": "pending",
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "game_id": 401756188,
+   "side_label": "Cincinnati +6.5",
+   "line_home": 6.5,
+   "edge": 4.5,
+   "final_home": null,
+   "final_away": null,
+   "result": "pending",
+   "units": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "game_id": 401756201,
+   "side_label": "Gonzaga -2",
+   "line_home": 2.0,
+   "edge": -3.4,
+   "final_home": null,
+   "final_away": null,
+   "result": "pending",
+   "units": 0.0
+  }
+ ]
+}

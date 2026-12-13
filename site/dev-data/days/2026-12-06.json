@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T13:38:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401754189,
+   "tip_et": "2026-12-06T19:00:00-05:00",
+   "away": {
+    "team_id": 239,
+    "name": "Baylor",
+    "conf": "Big 12",
+    "rank": 16
+   },
+   "home": {
+    "team_id": 52,
+    "name": "Florida State",
+    "conf": "ACC",
+    "rank": null
+   },
+   "line_home": -2.5,
+   "book": "draftkings",
+   "model_margin_home": 6.4,
+   "edge": 3.9,
+   "side": "home",
+   "side_label": "Florida State -2.5",
+   "availability_term": 3.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "M. Diallo",
+     "mpg": 23.6,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 23.6 mpg and 0 min in last game (Dec 5) \u2014 proxied OUT"
+    }
+   ]
+  },
+  {
+   "game_id": 401754196,
+   "tip_et": "2026-12-06T19:00:00-05:00",
+   "away": {
+    "team_id": 2006,
+    "name": "Akron",
+    "conf": "MAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 248,
+    "name": "Houston",
+    "conf": "Big 12",
+    "rank": 3
+   },
+   "line_home": -6.5,
+   "book": "betmgm",
+   "model_margin_home": 2.2,
+   "edge": -4.3,
+   "side": "away",
+   "side_label": "Akron +6.5",
+   "availability_term": 2.9,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "D. Brooks",
+     "mpg": 24.9,
+     "status": "doubtful",
+     "source": "report",
+     "note": "left knee \u2014 doubtful (coach presser, Dec 5)"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401754203,
+   "tip_et": "2026-12-06T19:00:00-05:00",
+   "away": {
+    "team_id": 41,
+    "name": "UConn",
+    "conf": "Big East",
+    "rank": 10
+   },
+   "home": {
+    "team_id": 2509,
+    "name": "Purdue",
+    "conf": "Big Ten",
+    "rank": 6
+   },
+   "line_home": -6.5,
+   "book": "draftkings",
+   "model_margin_home": 8.8,
+   "edge": 2.3,
+   "side": "home",
+   "side_label": "Purdue -6.5",
+   "availability_term": 1.4,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "A. Sanders",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "report",
+     "note": "hamstring \u2014 out 2 weeks (ESPN, Dec 5)"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  }
+ ],
+ "slate_size": 54,
+ "candidates": 18
+}

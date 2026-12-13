@@ -1,0 +1,92 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T13:38:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401754070,
+   "tip_et": "2026-11-30T21:00:00-05:00",
+   "away": {
+    "team_id": 2086,
+    "name": "Butler",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 84,
+    "name": "Indiana",
+    "conf": "Big Ten",
+    "rank": null
+   },
+   "line_home": 3.0,
+   "book": "draftkings",
+   "model_margin_home": 4.0,
+   "edge": 7.0,
+   "side": "home",
+   "side_label": "Indiana +3",
+   "availability_term": 1.7,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "M. Kovacic",
+     "mpg": 30.3,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Nov 29)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754077,
+   "tip_et": "2026-11-30T21:00:00-05:00",
+   "away": {
+    "team_id": 258,
+    "name": "Villanova",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 26,
+    "name": "UCLA",
+    "conf": "Big Ten",
+    "rank": 21
+   },
+   "line_home": -7.5,
+   "book": "fanduel",
+   "model_margin_home": 12.3,
+   "edge": 4.8,
+   "side": "home",
+   "side_label": "UCLA -7.5",
+   "availability_term": 0.9,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "C. Osei",
+     "mpg": 32.0,
+     "status": "questionable",
+     "source": "report",
+     "note": "foot soreness \u2014 questionable (ESPN, Nov 29)"
+    },
+    {
+     "team": "home",
+     "player": "T. Harper",
+     "mpg": 20.6,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Nov 29)"
+    },
+    {
+     "team": "home",
+     "player": "A. Kovacic",
+     "mpg": 26.2,
+     "status": "probable",
+     "source": "report",
+     "note": "wrist \u2014 probable, expected to start (beat writer, Nov 29)"
+    }
+   ]
+  }
+ ],
+ "near_misses": [],
+ "slate_size": 86,
+ "candidates": 19
+}

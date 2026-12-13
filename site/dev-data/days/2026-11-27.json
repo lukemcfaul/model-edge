@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-27",
+ "generated_at": "2026-11-27T13:38:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401754007,
+   "tip_et": "2026-11-27T21:00:00-05:00",
+   "away": {
+    "team_id": 288,
+    "name": "Vanderbilt",
+    "conf": "SEC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2181,
+    "name": "Drake",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": -1.5,
+   "book": "caesars",
+   "model_margin_home": 5.9,
+   "edge": 4.4,
+   "side": "home",
+   "side_label": "Drake -1.5",
+   "availability_term": 0.6,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "K. Walker",
+     "mpg": 20.0,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 31 min in last game (Nov 26) \u2014 treated available"
+    }
+   ]
+  },
+  {
+   "game_id": 401754014,
+   "tip_et": "2026-11-27T21:00:00-05:00",
+   "away": {
+    "team_id": 258,
+    "name": "Villanova",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2110,
+    "name": "Troy",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "line_home": -11.5,
+   "book": "caesars",
+   "model_margin_home": 5.0,
+   "edge": -6.5,
+   "side": "away",
+   "side_label": "Villanova +11.5",
+   "availability_term": 2.4,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "B. Brooks",
+     "mpg": 26.1,
+     "status": "doubtful",
+     "source": "report",
+     "note": "left knee \u2014 doubtful (coach presser, Nov 26)"
+    },
+    {
+     "team": "away",
+     "player": "M. Ivey",
+     "mpg": 24.4,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 24 min in last game (Nov 26) \u2014 treated available"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401754021,
+   "tip_et": "2026-11-27T19:00:00-05:00",
+   "away": {
+    "team_id": 2579,
+    "name": "South Carolina",
+    "conf": "SEC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 130,
+    "name": "Michigan",
+    "conf": "Big Ten",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "draftkings",
+   "model_margin_home": 8.8,
+   "edge": 2.3,
+   "side": "home",
+   "side_label": "Michigan -6.5",
+   "availability_term": 1.4,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "K. Vasquez",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "report",
+     "note": "ankle \u2014 ruled out (ESPN, Nov 26)"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  }
+ ],
+ "slate_size": 33,
+ "candidates": 14
+}

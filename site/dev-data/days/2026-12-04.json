@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T13:38:00Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401754154,
+   "tip_et": "2026-12-04T22:00:00-05:00",
+   "away": {
+    "team_id": 197,
+    "name": "Oklahoma State",
+    "conf": "Big 12",
+    "rank": null
+   },
+   "home": {
+    "team_id": 127,
+    "name": "Michigan State",
+    "conf": "Big Ten",
+    "rank": 12
+   },
+   "line_home": 1.5,
+   "book": "caesars",
+   "model_margin_home": 4.2,
+   "edge": 5.7,
+   "side": "home",
+   "side_label": "Michigan State +1.5",
+   "availability_term": 3.3,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "A. Carter",
+     "mpg": 17.6,
+     "status": "doubtful",
+     "source": "report",
+     "note": "back spasms \u2014 doubtful (ESPN, Dec 3)"
+    },
+    {
+     "team": "home",
+     "player": "C. Marchetti",
+     "mpg": 22.6,
+     "status": "out",
+     "source": "report",
+     "note": "concussion protocol, out (ESPN, Dec 3)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754161,
+   "tip_et": "2026-12-04T21:00:00-05:00",
+   "away": {
+    "team_id": 2006,
+    "name": "Akron",
+    "conf": "MAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2633,
+    "name": "Tennessee",
+    "conf": "SEC",
+    "rank": 4
+   },
+   "line_home": 7.5,
+   "book": "draftkings",
+   "model_margin_home": -2.8,
+   "edge": 4.7,
+   "side": "home",
+   "side_label": "Tennessee +7.5",
+   "availability_term": 3.2,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "A. Nowak",
+     "mpg": 13.5,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 24 min in last game (Dec 3) \u2014 treated available"
+    },
+    {
+     "team": "away",
+     "player": "M. Bennett",
+     "mpg": 24.5,
+     "status": "out",
+     "source": "report",
+     "note": "hamstring \u2014 out 2 weeks (ESPN, Dec 3)"
+    },
+    {
+     "team": "home",
+     "player": "D. Smith",
+     "mpg": 23.1,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Dec 3)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754168,
+   "tip_et": "2026-12-04T19:00:00-05:00",
+   "away": {
+    "team_id": 288,
+    "name": "Vanderbilt",
+    "conf": "SEC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 57,
+    "name": "Florida",
+    "conf": "SEC",
+    "rank": 1
+   },
+   "line_home": -1.5,
+   "book": "caesars",
+   "model_margin_home": 5.5,
+   "edge": 4.0,
+   "side": "home",
+   "side_label": "Florida -1.5",
+   "availability_term": 0.9,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "D. Osei",
+     "mpg": 14.9,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Dec 3)"
+    },
+    {
+     "team": "home",
+     "player": "A. Vasquez",
+     "mpg": 17.2,
+     "status": "out",
+     "source": "report",
+     "note": "concussion protocol, out (ESPN, Dec 3)"
+    },
+    {
+     "team": "home",
+     "player": "B. Diallo",
+     "mpg": 25.6,
+     "status": "probable",
+     "source": "report",
+     "note": "wrist \u2014 probable, expected to start (beat writer, Dec 3)"
+    }
+   ]
+  }
+ ],
+ "near_misses": [],
+ "slate_size": 69,
+ "candidates": 6
+}

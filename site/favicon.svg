@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Model Edge">
+  <rect width="64" height="64" rx="14" fill="#3b2fa8"/>
+  <path d="M10 46 L26 29 L36 39 L54 16" fill="none" stroke="#d6ff3d" stroke-width="7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 16 H54 V30" fill="none" stroke="#d6ff3d" stroke-width="7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

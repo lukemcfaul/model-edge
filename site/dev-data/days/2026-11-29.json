@@ -1,0 +1,84 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T13:38:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401754056,
+   "tip_et": "2026-11-29T19:00:00-05:00",
+   "away": {
+    "team_id": 258,
+    "name": "Villanova",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 130,
+    "name": "Michigan",
+    "conf": "Big Ten",
+    "rank": null
+   },
+   "line_home": 9.5,
+   "book": "caesars",
+   "model_margin_home": -14.3,
+   "edge": -4.8,
+   "side": "away",
+   "side_label": "Villanova -9.5",
+   "availability_term": 3.4,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "C. Carter",
+     "mpg": 27.7,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Nov 28)"
+    },
+    {
+     "team": "away",
+     "player": "R. Smith",
+     "mpg": 28.1,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Nov 28)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754063,
+   "tip_et": "2026-11-29T20:00:00-05:00",
+   "away": {
+    "team_id": 2110,
+    "name": "Troy",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "home": {
+    "team_id": 12,
+    "name": "Arizona",
+    "conf": "Big 12",
+    "rank": 7
+   },
+   "line_home": -5.5,
+   "book": "caesars",
+   "model_margin_home": -0.0,
+   "edge": -5.5,
+   "side": "away",
+   "side_label": "Troy +5.5",
+   "availability_term": 1.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "J. Brooks",
+     "mpg": 19.5,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 19 min in last game (Nov 28) \u2014 treated available"
+    }
+   ]
+  }
+ ],
+ "near_misses": [],
+ "slate_size": 51,
+ "candidates": 11
+}

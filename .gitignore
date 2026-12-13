@@ -1,0 +1,6 @@
+# nightly model data cache (rebuilt/cached in CI)
+.data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

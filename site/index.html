@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Model Edge</title>
+<meta name="description" content="One college basketball model, three hard conditions, every bet it makes published before tip. Paper-traded in the open.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#5240e3">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Model Edge">
+<meta property="og:title" content="Model Edge">
+<meta property="og:description" content="One college basketball model, three hard conditions, every bet it makes published before tip. Paper-traded in the open.">
+<meta property="og:url" content="https://lukemcfaul.github.io/model-edge/">
+<meta property="og:image" content="./assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Model Edge">
+<meta name="twitter:description" content="One college basketball model, three hard conditions, every bet it makes published before tip.">
+<meta name="twitter:image" content="./assets/og.png">
+
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/today" aria-label="Model Edge home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17.5 9 11l4 4 8-9.5"/><path d="M15 5.5h6v6"/></svg>
+      </span>
+      <span class="brand-text">Model<span class="brand-accent">Edge</span></span>
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Views">
+      <a class="tab" href="#/today" data-view="today">Today</a>
+      <a class="tab" href="#/record" data-view="record">Record</a>
+      <a class="tab" href="#/method" data-view="method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div id="dev-banner" class="dev-banner" hidden>
+    <strong>Dev fixtures</strong> — reading <code>dev-data/</code>, not live pipeline output.
+    <a href="./">Switch to live data</a>
+  </div>
+
+  <section id="view-today" class="view" aria-labelledby="today-h"></section>
+  <section id="view-record" class="view" hidden aria-labelledby="record-h"></section>
+  <section id="view-method" class="view" hidden aria-labelledby="method-h"></section>
+</main>
+
+<footer class="footer wrap">
+  <p><strong>Model Edge</strong> — a public paper-trade of one college basketball spread model.
+  Nothing here is advice, and no money is being wagered. For entertainment and
+  accountability only.</p>
+  <p class="footer-meta">
+    <span id="footer-stamp"></span>
+    <a href="#/method">How it works</a>
+    <a href="https://lukemcfaul.github.io/cbb-rapm/">Floor Time analytics</a>
+  </p>
+</footer>
+
+<script src="./assets/js/chart.js"></script>
+<script src="./assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T13:38:00Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401754238,
+   "tip_et": "2026-12-08T21:00:00-05:00",
+   "away": {
+    "team_id": 2006,
+    "name": "Akron",
+    "conf": "MAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 12,
+    "name": "Arizona",
+    "conf": "Big 12",
+    "rank": 7
+   },
+   "line_home": -4.5,
+   "book": "fanduel",
+   "model_margin_home": -2.8,
+   "edge": -7.3,
+   "side": "away",
+   "side_label": "Akron +4.5",
+   "availability_term": 1.4,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "K. Walker",
+     "mpg": 28.5,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Dec 7)"
+    },
+    {
+     "team": "away",
+     "player": "K. Ivey",
+     "mpg": 30.7,
+     "status": "doubtful",
+     "source": "report",
+     "note": "left knee \u2014 doubtful (coach presser, Dec 7)"
+    },
+    {
+     "team": "home",
+     "player": "T. Carter",
+     "mpg": 31.0,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Dec 7)"
+    }
+   ]
+  },
+  {
+   "game_id": 401754245,
+   "tip_et": "2026-12-08T22:00:00-05:00",
+   "away": {
+    "team_id": 2440,
+    "name": "Northern Iowa",
+    "conf": "MVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 84,
+    "name": "Indiana",
+    "conf": "Big Ten",
+    "rank": null
+   },
+   "line_home": -1.5,
+   "book": "betmgm",
+   "model_margin_home": 8.1,
+   "edge": 6.6,
+   "side": "home",
+   "side_label": "Indiana -1.5",
+   "availability_term": 1.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "R. Walker",
+     "mpg": 32.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 32.9 mpg and 0 min in last game (Dec 7) \u2014 proxied OUT"
+    }
+   ]
+  }
+ ],
+ "near_misses": [],
+ "slate_size": 78,
+ "candidates": 18
+}

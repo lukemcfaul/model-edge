@@ -1,0 +1,20 @@
+# Model Edge pipeline. Python 3.12.
+#
+# Pinned loosely, the way cbb-rapm pins: a floor that carries the APIs this code
+# uses and a ceiling at the next major, so a point release lands without a
+# dependency bump and a breaking one cannot arrive unannounced.
+#
+# The model stack itself is NOT a dependency - `$CBB_RAPM_PATH/src` is put on
+# sys.path by `pipeline.config.add_model_stack()`. These are exactly the
+# libraries that stack and this pipeline share.
+
+numpy>=1.26,<3
+pandas>=2.1,<3
+pyarrow>=14,<23
+scipy>=1.11,<2
+scikit-learn>=1.3,<2
+polars>=0.20,<2
+requests>=2.31,<3
+
+# tests
+pytest>=7.4,<9

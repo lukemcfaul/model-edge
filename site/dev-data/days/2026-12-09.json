@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T13:38:00Z",
+ "injury_mode": "sonnet",
+ "bets": [
+  {
+   "game_id": 401754252,
+   "tip_et": "2026-12-09T22:00:00-05:00",
+   "away": {
+    "team_id": 153,
+    "name": "North Carolina",
+    "conf": "ACC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2509,
+    "name": "Purdue",
+    "conf": "Big Ten",
+    "rank": 6
+   },
+   "line_home": -4.5,
+   "book": "betmgm",
+   "model_margin_home": 11.2,
+   "edge": 6.7,
+   "side": "home",
+   "side_label": "Purdue -4.5",
+   "availability_term": 0.5,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "A. Sanders",
+     "mpg": 19.6,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 28 min in last game (Dec 8) \u2014 treated available"
+    },
+    {
+     "team": "away",
+     "player": "M. Walker",
+     "mpg": 16.4,
+     "status": "available",
+     "source": "proxy",
+     "note": "no report; played 32 min in last game (Dec 8) \u2014 treated available"
+    }
+   ]
+  },
+  {
+   "game_id": 401754259,
+   "tip_et": "2026-12-09T21:00:00-05:00",
+   "away": {
+    "team_id": 2305,
+    "name": "Kansas",
+    "conf": "Big 12",
+    "rank": 5
+   },
+   "home": {
+    "team_id": 2440,
+    "name": "Northern Iowa",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": -9.5,
+   "book": "betmgm",
+   "model_margin_home": 4.6,
+   "edge": -4.9,
+   "side": "away",
+   "side_label": "Kansas +9.5",
+   "availability_term": 2.1,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "D. Walker",
+     "mpg": 25.6,
+     "status": "probable",
+     "source": "report",
+     "note": "minor hip strain \u2014 probable (ESPN, Dec 8)"
+    },
+    {
+     "team": "home",
+     "player": "A. Brooks",
+     "mpg": 15.4,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Dec 8)"
+    },
+    {
+     "team": "away",
+     "player": "K. Diallo",
+     "mpg": 21.4,
+     "status": "questionable",
+     "source": "report",
+     "note": "right shoulder \u2014 game-time decision (coach presser, Dec 8)"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401754266,
+   "tip_et": "2026-12-09T19:00:00-05:00",
+   "away": {
+    "team_id": 41,
+    "name": "UConn",
+    "conf": "Big East",
+    "rank": 10
+   },
+   "home": {
+    "team_id": 239,
+    "name": "Baylor",
+    "conf": "Big 12",
+    "rank": 16
+   },
+   "line_home": -6.5,
+   "book": "draftkings",
+   "model_margin_home": 8.8,
+   "edge": 2.3,
+   "side": "home",
+   "side_label": "Baylor -6.5",
+   "availability_term": 1.4,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "T. Lindqvist",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "report",
+     "note": "illness \u2014 did not travel (team release, Dec 8)"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  }
+ ],
+ "slate_size": 60,
+ "candidates": 15
+}
