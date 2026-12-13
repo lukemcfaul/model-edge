@@ -28,7 +28,7 @@
    known view segment (/model-edge/record -> /model-edge/#/record) and keeping
    any query string. Works at a project subpath or at a domain root. */
 (function () {
-  var views = { today: 1, record: 1, method: 1 };
+  var views = { today: 1, record: 1, backtest: 1, method: 1 };
   var seg = location.pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
   var base = seg.length > 1 ? "/" + seg[0] + "/" : "/";
   var tail = seg.length > 1 ? seg[1] : seg[0];

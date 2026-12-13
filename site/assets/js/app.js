@@ -20,7 +20,9 @@
     days: {},         // date -> {ok, data}
     date: null,
     season: "all",
-    tableOpen: false
+    tableOpen: false,
+    backtest: null,   // {summary, bets, gate_sensitivity} — fetched lazily
+    btSeason: "all"
   };
 
   /* ------------------------------------------------------------ helpers */
@@ -68,6 +70,11 @@
     var d = parseDate(s);
     if (isNaN(d)) return s;
     return MONTHS[d.getMonth()].slice(0, 3) + " " + d.getDate();
+  }
+  function fmtShortYear(s) {            // the backtest spans seven seasons
+    var d = parseDate(s);
+    if (isNaN(d)) return s;
+    return MONTHS[d.getMonth()].slice(0, 3) + " " + d.getDate() + ", " + d.getFullYear();
   }
   function fmtMed(s) {
     var d = parseDate(s);
@@ -825,6 +832,294 @@
     return h("div", { class: "card card-pad" }, [h("div", { class: "table-wrap log-wrap" }, [tb])]);
   }
 
+  /* ============================================================= BACKTEST */
+  /* The hindsight walk-forward log. Structurally this is Record's twin, but it
+     is framed as history that knew the future: a sepia token set (see
+     #view-backtest in the CSS), a persistent banner, and a "backtest" chip on
+     every single row. Nothing here is a forward result. */
+
+  var HINDSIGHT_SHORT =
+    "Hindsight availability: the backtest knew who actually played. Not a forward record.";
+
+  function btBanner() {
+    return h("aside", { class: "bt-banner", role: "note" }, [
+      h("p", { class: "bt-tag", text: "⚠ Hindsight — not a live result" }),
+      h("p", {}, [
+        "Every bet below was reconstructed ", h("strong", { text: "after the games were played" }),
+        ", using ", h("strong", { text: "perfect knowledge of who was available" }),
+        ". Live, that is the one thing nobody has at bet time. Read these numbers as an ",
+        h("strong", { text: "upper bound under ideal information" }), ", never as a forecast — the real test is the ",
+        h("a", { href: "#/record", text: "live Record" }), "."
+      ])
+    ]);
+  }
+
+  function loadBacktest() {
+    if (state.backtest) return Promise.resolve(state.backtest);
+    return fetchJSON(ROOT + "backtest.json").then(function (r) {
+      state.backtest = r;
+      return r;
+    });
+  }
+
+  function renderBacktest() {
+    var view = document.getElementById("view-backtest");
+    clear(view);
+    view.appendChild(h("h1", { id: "backtest-h", text: "Backtest" }));
+    view.appendChild(h("p", { class: "lede", text:
+      "The walk-forward history the betting rule was selected on — every bet it would have made, " +
+      "season by season, with the hindsight it had and the live record does not." }));
+    view.appendChild(btBanner());
+    var slot = h("div", { class: "bt-slot" });
+    view.appendChild(slot);
+    slot.appendChild(h("p", { class: "loading", text: "Loading the backtest…" }));
+
+    loadBacktest().then(function (res) {
+      clear(slot);
+      if (!res.ok || !res.data || !Array.isArray(res.data.bets)) {
+        slot.appendChild(h("div", { class: "msg" }, [
+          h("p", {}, [h("strong", { text: "No backtest file." })]),
+          h("p", { text: "data/backtest.json has not been exported yet. It is written by " +
+            "scripts/export_backtest.py from the strategy study's walk-forward bet log." })
+        ]));
+        return;
+      }
+      paintBacktest(slot, res.data);
+    });
+  }
+
+  function paintBacktest(slot, doc) {
+    var sum = doc.summary || {};
+    var all = doc.bets.slice();                 // exporter writes newest first
+
+    var bySeason = sum.by_season || {};
+    var seasonKeys = {};
+    all.forEach(function (b) { if (b.season) seasonKeys[String(b.season)] = 1; });
+    Object.keys(bySeason).forEach(function (s) { seasonKeys[s] = 1; });
+    seasonKeys = Object.keys(seasonKeys).sort().reverse();
+    if (state.btSeason !== "all" && seasonKeys.indexOf(state.btSeason) === -1) state.btSeason = "all";
+
+    var scoped = state.btSeason === "all"
+      ? all
+      : all.filter(function (b) { return String(b.season) === state.btSeason; });
+    var t = tally(scoped);
+    var dec = t.wins + t.losses;
+    var winPct = dec ? (100 * t.wins / dec) : null;
+    var roi = t.n ? (t.units / t.n) * 100 : 0;
+
+    /* one filter row, scoping the figures and the log beneath it */
+    if (seasonKeys.length > 1) {
+      var sel = h("select", {
+        class: "ctrl", "aria-label": "Season",
+        onchange: function (e) { state.btSeason = e.target.value; renderBacktest(); }
+      });
+      sel.appendChild(h("option", { value: "all", text: "All seasons", selected: state.btSeason === "all" }));
+      seasonKeys.forEach(function (s) {
+        sel.appendChild(h("option", { value: s, text: seasonLabel(s), selected: state.btSeason === s }));
+      });
+      slot.appendChild(h("div", { class: "filterbar" }, [
+        h("span", { class: "fb-label", text: "Season" }), sel,
+        h("span", { class: "bt-chip", text: "backtest" })
+      ]));
+    }
+
+    /* headline figures — win% is the hero here, because it is the number the
+       rule was selected on and the number people will quote */
+    slot.appendChild(h("div", { class: "kpis" }, [
+      h("div", { class: "card kpi kpi-hero bt-hero" }, [
+        h("div", { class: "k-label", text: "Win % · hindsight" }),
+        h("div", { class: "k-value", text: winPct === null ? "—" : winPct.toFixed(1) + "%" }),
+        h("div", { class: "k-sub", text: t.n + " bet" + (t.n === 1 ? "" : "s") +
+          (state.btSeason === "all" && sum.span ? " · " + sum.span : "") })
+      ]),
+      kpi("Record", t.wins + "-" + t.losses + (t.pushes ? "-" + t.pushes : ""), "against the spread"),
+      kpi("ROI", signed(roi, 1) + "%", "per unit risked", roi > 0 ? "v-pos" : roi < 0 ? "v-neg" : null),
+      kpi("Units", signed(t.units, 2), "flat 1u at −110", t.units > 0 ? "v-pos" : t.units < 0 ? "v-neg" : null),
+      kpi("Break-even", "52.4%", "the number to beat at −110")
+    ]));
+
+    /* provenance, in one line, so the figures above are not free-floating */
+    var ruleSeasons = {}, allSeasons = {};
+    all.forEach(function (b) {
+      allSeasons[b.season] = 1;
+      if (b.config === sum.rule_config) ruleSeasons[b.season] = 1;
+    });
+    var nAll = Object.keys(allSeasons).length, nRule = Object.keys(ruleSeasons).length;
+    slot.appendChild(h("p", { class: "chart-note", text:
+      "Walk-forward: for each season the config and the half-life were both chosen on strictly earlier seasons, so " +
+      "the selection is not peeking either. Across the " + nAll + " seasons the selector landed on " +
+      ((sum.configs || []).length || "a few") + " variants of the same rule — the headline one, " +
+      (sum.rule_config || "") + ", in " + nRule + " of them. The season table below is the whole history; the " +
+      "figures above follow the season picker." }));
+
+    /* per-season table (always the full history, not the season filter) */
+    slot.appendChild(h("div", { class: "section-head" }, [
+      h("h2", { text: "By season" }),
+      h("span", { class: "note", text: "whole history, hindsight availability" })
+    ]));
+    slot.appendChild(btSeasonTable(all, seasonKeys));
+
+    /* the full log */
+    slot.appendChild(h("div", { class: "section-head" }, [
+      h("h2", { text: "Every backtest bet" }),
+      h("span", { class: "note", text: scoped.length + " rows · newest first" })
+    ]));
+    slot.appendChild(btLogTable(scoped));
+
+    /* gate sensitivity */
+    slot.appendChild(gateSensitivity(doc.gate_sensitivity));
+  }
+
+  function btSeasonTable(all, seasonKeys) {
+    var tb = h("table", { class: "tbl" }, [
+      h("caption", { text: "Backtest record by season — hindsight availability throughout." }),
+      h("thead", {}, [h("tr", {}, [
+        h("th", { class: "l", text: "Season" }), h("th", { text: "Bets" }),
+        h("th", { text: "W" }), h("th", { text: "L" }), h("th", { text: "P" }),
+        h("th", { text: "Win %" }), h("th", { text: "Units" }), h("th", { text: "ROI" })
+      ])])
+    ]);
+    var body = h("tbody");
+    seasonKeys.forEach(function (s) {
+      var t = tally(all.filter(function (b) { return String(b.season) === s; }));
+      var dec = t.wins + t.losses;
+      body.appendChild(h("tr", {}, [
+        h("td", { class: "l team-cell", text: seasonLabel(s) }),
+        h("td", { text: t.n }),
+        h("td", { text: t.wins }), h("td", { text: t.losses }), h("td", { text: t.pushes }),
+        h("td", { text: dec ? (100 * t.wins / dec).toFixed(1) + "%" : "—" }),
+        h("td", { class: t.units > 0 ? "v-pos" : t.units < 0 ? "v-neg" : "", text: signed(t.units, 2) }),
+        h("td", { text: t.n ? signed((t.units / t.n) * 100, 1) + "%" : "—" })
+      ]));
+    });
+    tb.appendChild(body);
+    return h("div", { class: "card card-pad" }, [h("div", { class: "table-wrap" }, [tb])]);
+  }
+
+  function btLogTable(rows) {
+    var tb = h("table", { class: "tbl bt-log-tbl" }, [
+      h("thead", {}, [h("tr", {}, [
+        h("th", { class: "l", text: "Date" }), h("th", { class: "l", text: "Game" }),
+        h("th", { class: "l", text: "Bet" }), h("th", { text: "Edge" }),
+        h("th", { text: "Gate" }), h("th", { class: "l", text: "Result" }),
+        h("th", { text: "Units" }), h("th", { class: "l", text: "Basis" })
+      ])])
+    ]);
+    var body = h("tbody");
+    rows.forEach(function (b) {
+      body.appendChild(h("tr", {}, [
+        h("td", { class: "l", text: fmtShortYear(b.date) }),
+        h("td", { class: "l team-cell", text: (b.away || "?") + " @ " + (b.home || "?") }),
+        h("td", { class: "l team-cell", text: prettyLabel(b.side_label) || "—" }),
+        h("td", { text: num(Math.abs(b.edge), 1) }),
+        h("td", { text: b.availability_term === null || b.availability_term === undefined
+          ? "—" : num(b.availability_term, 2) }),
+        h("td", { class: "l" }, [resultChip(b.result || "pending", null)]),
+        h("td", {
+          class: (b.result === "win" ? "v-pos" : b.result === "loss" ? "v-neg" : ""),
+          text: b.result === "pending" ? "—" : signed(b.units, 3)
+        }),
+        h("td", { class: "l" }, [h("span", { class: "bt-chip", title: HINDSIGHT_SHORT, text: "backtest" })])
+      ]));
+    });
+    tb.appendChild(body);
+    return h("div", { class: "card card-pad" }, [h("div", { class: "table-wrap log-wrap" }, [tb])]);
+  }
+
+  /* --------------------------------------------------- gate sensitivity */
+  function gateSensitivity(rows) {
+    var wrap = h("div", {});
+    wrap.appendChild(h("div", { class: "section-head" }, [
+      h("h2", { text: "What the availability gate is worth" }),
+      h("span", { class: "note", text: "one knob, held everything else fixed" })
+    ]));
+
+    var prose = h("div", { class: "card card-pad" }, [
+      h("p", { class: "sub", html:
+        'The rule demands an availability term of at least <strong>0.5</strong>, pointing the same way as the bet. ' +
+        'That one threshold is the whole thesis — it is what makes this an injury system rather than a ratings ' +
+        'system. Below it is swept from <strong>0</strong> (take every 3-point edge, injuries or not) up to ' +
+        '<strong>1.5</strong> (only loud absences), with the edge and spread filters left exactly where the rule ' +
+        'puts them. <strong>Pooled</strong> is all twelve seasons in the study panel; <strong>live</strong> is the ' +
+        '2024–27 single-book era, where the line data looks like what the site actually gets now.' }),
+      h("p", { class: "sub", html:
+        'At gate 0 the system is a plain model-versus-market bet and it does not clear break-even live. The first ' +
+        'notch of a gate is where almost all of the result appears. Past 0.5 the measured rate keeps climbing — but ' +
+        'so does the width of the interval, and the rows above 1.0 are a few dozen bets, which is no evidence at ' +
+        'all. Worse, the gate is read off <strong>hindsight availability</strong>: a louder gate means a louder ' +
+        'piece of information the site will not have at bet time, so the top rows are where this table is most ' +
+        'inflated, not least. The intervals are exact binomial (Clopper–Pearson) on decisions; most of these rows ' +
+        'overlap each other.' })
+    ]);
+
+    if (!Array.isArray(rows) || !rows.length) {
+      prose.appendChild(h("p", { class: "chart-note", text: "The sweep is not in this export." }));
+      wrap.appendChild(prose);
+      return wrap;
+    }
+
+    var gates = [];
+    rows.forEach(function (r) { if (gates.indexOf(r.gate) === -1) gates.push(r.gate); });
+    gates.sort(function (a, b) { return a - b; });
+    function cell(g, arm) {
+      for (var i = 0; i < rows.length; i++) {
+        if (rows[i].gate === g && rows[i].arm === arm) return rows[i];
+      }
+      return null;
+    }
+
+    var tb = h("table", { class: "tbl gate-tbl" }, [
+      h("caption", { text: "Gate sweep — bets (pushes included), cover rate over decisions with an exact 95% " +
+        "binomial interval, and ROI at −110. Hindsight availability throughout; 0.5 is the precommitted rule." }),
+      h("thead", {}, [
+        h("tr", { class: "grp" }, [
+          h("th", { class: "l", text: "" }),
+          h("th", { class: "g", colspan: "4", text: "Pooled" }),
+          h("th", { class: "g", colspan: "4", text: "Live (walk-forward)" })
+        ]),
+        h("tr", {}, [
+          h("th", { class: "l", text: "Gate" }),
+          h("th", { text: "Bets" }), h("th", { text: "Win %" }), h("th", { text: "95% CI" }), h("th", { text: "ROI" }),
+          h("th", { text: "Bets" }), h("th", { text: "Win %" }), h("th", { text: "95% CI" }), h("th", { text: "ROI" })
+        ])
+      ])
+    ]);
+    var body = h("tbody");
+    gates.forEach(function (g) {
+      var isRule = Math.abs(g - AVAIL_GATE) < 1e-9;
+      var tr = h("tr", { class: isRule ? "is-rule" : null }, [
+        h("td", { class: "l" }, [
+          (+g).toFixed(2).replace(/0$/, ""),
+          isRule ? h("span", { class: "gate-mark", text: " ◂ the rule" }) : null
+        ])
+      ]);
+      ["pooled", "live"].forEach(function (arm) {
+        var r = cell(g, arm);
+        if (!r) {
+          tr.appendChild(h("td", { text: "—" })); tr.appendChild(h("td", { text: "—" }));
+          tr.appendChild(h("td", { text: "—" })); tr.appendChild(h("td", { text: "—" }));
+          return;
+        }
+        tr.appendChild(h("td", { text: r.bets }));
+        tr.appendChild(h("td", { text: r.win_pct === null || r.win_pct === undefined ? "—" : num(r.win_pct, 1) + "%" }));
+        tr.appendChild(h("td", { class: "ci", text: (r.ci95 && r.ci95.length === 2)
+          ? num(r.ci95[0], 1) + "–" + num(r.ci95[1], 1) : "—" }));
+        tr.appendChild(h("td", {
+          class: r.roi_pct > 0 ? "v-pos" : r.roi_pct < 0 ? "v-neg" : "",
+          text: r.roi_pct === null || r.roi_pct === undefined ? "—" : signed(r.roi_pct, 1) + "%"
+        }));
+      });
+      body.appendChild(tr);
+    });
+    tb.appendChild(body);
+    prose.appendChild(h("div", { class: "table-wrap" }, [tb]));
+    prose.appendChild(h("p", { class: "chart-note", text:
+      "Read this as a sensitivity check, not a menu. The gate was not picked from this table — it was fixed at 0.5 " +
+      "before any bet was published, and the sweep exists so you can see how much of the result rides on it." }));
+    wrap.appendChild(prose);
+    return wrap;
+  }
+
   /* =============================================================== METHOD */
   var METHOD_HTML = [
     '<h1 id="method-h">Method</h1>',
@@ -886,6 +1181,9 @@
     '  honest test is the forward record on the <a href="#/record">Record</a> page: every bet published ',
     '  before tip, graded, nothing removed. A real sample takes hundreds of bets — at a handful of bets a ',
     '  week, that is seasons, not weeks. Expect long stretches that look like nothing.</p>',
+    '  <p>Every one of those 466 bets is listed on the <a href="#/backtest">Backtest</a> page, season by ',
+    '  season, along with a sweep of the availability gate so you can see how much of the result hangs on ',
+    '  that one threshold. It is kept on its own page, in its own colours, so it is never read as a record.</p>',
     '</div>',
 
     '<h2>House rules</h2>',
@@ -910,7 +1208,7 @@
   }
 
   /* ================================================================ ROUTE */
-  var VIEWS = ["today", "record", "method"];
+  var VIEWS = ["today", "record", "backtest", "method"];
   function currentRoute() {
     var hash = location.hash.replace(/^#\/?/, "");
     var parts = hash.split("/").filter(Boolean);
@@ -932,6 +1230,8 @@
       renderToday();
     } else if (r.view === "record") {
       renderRecord();
+    } else if (r.view === "backtest") {
+      renderBacktest();
     } else {
       renderMethod();
     }

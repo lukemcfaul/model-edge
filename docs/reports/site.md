@@ -1,7 +1,9 @@
 # Site report — `site/`
 
 The Model Edge front end: a no-build static site that reads the pipeline's JSON
-at runtime and renders three views. Built against `docs/CONTRACT.md`.
+at runtime and renders four views. Built against `docs/CONTRACT.md`.
+(§8 covers the Backtest view and `site/data/backtest.json`, which were added
+after the original three-view build.)
 
 ---
 
@@ -9,7 +11,7 @@ at runtime and renders three views. Built against `docs/CONTRACT.md`.
 
 ```
 site/
-  index.html              app shell: topbar, 3 view containers, footer, meta/OG
+  index.html              app shell: topbar, 4 view containers, footer, meta/OG
   404.html                Pages deep-link catcher -> redirects into hash routing
   favicon.svg             violet tile + lime trend arrow
   assets/
@@ -37,6 +39,7 @@ the deploy step is a plain copy of `site/` (see §7).
 | `#/today` | the latest day in `index.json` |
 | `#/today/2026-12-13` | that specific day's card |
 | `#/record` | the ledger |
+| `#/backtest` | the hindsight walk-forward log (§8) |
 | `#/method` | the write-up |
 
 Every asset and data URL is **relative** (`./assets/…`, `./data/…`), so the site
@@ -269,3 +272,145 @@ Both themes were rendered via Playwright's `colorScheme`, i.e. through
   internally consistent (every bet satisfies the three conditions, every near-miss
   fails exactly the filters it claims, every graded result agrees with its final
   score and the side taken, and every proxy "out" has mpg > 20).
+
+---
+
+## 8. The Backtest view
+
+A fourth tab, `#/backtest`, publishing the history the betting rule was selected
+on. It exists because the Method page was quoting "61.9% on 466 bets" as a bare
+number with no way to check it; now the 466 bets are on the page.
+
+### 8.1 `scripts/export_backtest.py` → `site/data/backtest.json`
+
+Reads `../cbb-rapm` (read-only) and writes one file. **136 KB**, well inside the
+300 KB budget. Run it with `python3 scripts/export_backtest.py`
+(`--cbb-rapm PATH` / `--out PATH` if the checkout is elsewhere).
+
+**The honest bet log is a join, not a file.** `strategy_bets.parquet` is 81,180
+rows — every (family, half-life, config) the study searched, nearly all of it
+in-sample. The walk-forward path where both the config *and* the half-life were
+chosen on strictly earlier seasons lives in `strategy_selected.parquet`. So:
+
+```
+strategy_bets ⋈ strategy_selected[family == "agreement_gate"]
+              on (family, season, halflife)      →  466 rows
+```
+
+which is `hoops.exp.edges.meta_ledger`. It reproduces `strategy.md` exactly:
+**466 bets, 286-176-4, 61.90%, ROI +18.0% (+83.97u), 2019-11-12 → 2026-12-05,
+eight evaluation seasons (2019–20 → 2026–27)**.
+
+Two traps the script is written around, both documented in its docstring:
+
+- `strategy_bets.cover` is the **game's** cover sign, `sign(actual_m − line_m)` —
+  not the bet's result. The result is `side * cover` (+1/−1/0). Reading `cover`
+  directly gives 51.7%; the right answer is 61.9%.
+- `games.spread_close` is the posted home-relative number; the panel's `line_m`
+  is the implied home margin. They are exact negations. `line_home` in the JSON
+  is `spread_close`, matching `docs/CONTRACT.md`.
+
+Team names come from `data/mbb/raw/teams_<season>.parquet`, using the
+**`location`** column (`"North Carolina"`), which is what the pipeline puts in
+`away.name`/`home.name` — not `display_name` (adds the mascot) or `short_name`
+(abbreviates "State"). All 466 rows resolve; the script hard-fails if any do not.
+
+The emitted shape, newest first:
+
+```json
+{ "generated_at": "...", "source": "...", "hindsight": "...",
+  "summary": {"bets":466,"wins":286,"losses":176,"pushes":4,"win_pct":61.9,
+              "units":83.974,"roi_pct":18.02,"span":"2019–20 → 2026–27",
+              "seasons":8,"configs":[...],"rule_config":"adj:cons3:x3:sprd12:agr0.5",
+              "by_season":{"2020":{...}, ...}},
+  "gate_sensitivity": [{"gate":0.5,"arm":"pooled","bets":473,"wins":299,
+                        "losses":168,"pushes":6,"win_pct":64.03,
+                        "ci95":[59.5,68.4],"roi_pct":21.94}, ...],
+  "bets": [{"date","season","away","home","neutral","line_home","side",
+            "side_label","edge","availability_term","final_home","final_away",
+            "result","units","config"}, ...] }
+```
+
+**The gate sweep** reuses `hoops.exp.strategy` rather than reimplementing it:
+`load_panel()`, then the `adj:cons3:x3:sprd12:agr0.5` row out of
+`enumerate_configs()` cloned seven times with only `agree_abs` varied
+(0, 0.1, 0.25, 0.5, 0.75, 1.0, 1.5), fed to `sides_for()`. Cover is
+`sign(actual_m − line_m)`; intervals are `edges.clopper_pearson` (exact
+binomial, over decisions). Two arms: **pooled** = all panel seasons 2015–2027,
+**live** = 2024–27, the single-book era, matching `strategy.md`'s `ERAS`.
+
+This reproduces the study's §5.2 ablation table cell-for-cell — gate 0 pooled
+4,224 decisions at 53.55%, gate 0.5 pooled 467 decisions at 64.03%, live 166 at
+62.05% — which is the script's own correctness check. (The JSON's `bets` counts
+pushes; the report's column counts decisions, hence 473 vs 467.) The script also
+asserts `strategy.PLAYER_W == 0.170` before trusting its own gate arithmetic.
+
+### 8.2 The view
+
+Structurally Record's twin — same KPI row, same table idioms, same result
+chips — deliberately, so the comparison is apples to apples. Everything else is
+built to stop a reader mistaking it for a live record:
+
+- **A persistent banner** under the lede, `position: sticky` beneath the topbar
+  on desktop (static under 640px, where the topbar grows a third row for the
+  tabs): hindsight availability, upper bound under ideal information, and a link
+  to the live Record. It is the only amber thing on the page.
+- **A sepia token set, scoped to `#view-backtest`.** The violet accent and the
+  white/slate card surfaces are re-pointed at warm browns and cream
+  (`--accent`, `--accent-soft`, `--accent-deep`, `--surface-1/2`, `--lime`), in
+  both themes, so the whole view reads as archival against the live site's
+  electric violet. No new global tokens; nothing outside the view changes.
+- **A `backtest` watermark chip on every single row** of the log (466 of them),
+  plus one beside the season filter, each titled with the hindsight sentence.
+- **A diagonal hatch** over the hero KPI tile, via an `::before` overlay driven
+  by a `--hatch` token (lighter in dark, where it would otherwise shout).
+
+Content: five KPIs with **win % as the hero figure** (it is the number people
+quote, so it is the number that gets the hindsight label, `WIN % · HINDSIGHT`);
+a one-line provenance note saying the selector landed on 3 variants of the rule
+across the 8 seasons; a per-season table (always the full history); the complete
+466-row log, scrolling inside `.log-wrap`; and the gate sweep with two paragraphs
+of explanation.
+
+The gate-sweep copy is written against what the table actually shows, not the
+intuitive story: loosening the gate to 0 collapses the system to a plain
+model-vs-market bet that does not clear break-even live; the *first notch* of a
+gate is where nearly all of the result appears; and the rows above 1.0 look
+spectacular (80%, 84.6%) on a few dozen bets — which is not evidence, and is
+*more* inflated rather than less, because a louder gate means a louder piece of
+hindsight. The 0.5 row is marked `◂ THE RULE` and says plainly that the gate was
+fixed before publication and not chosen from this table.
+
+The Method page's backtest callout gained a third paragraph linking to the new
+view; `404.html`'s `views` map gained `backtest` so `/model-edge/backtest`
+promotes to `#/backtest`.
+
+### 8.3 Verification
+
+Same harness as §6: `python3 -m http.server` from `site/`, Playwright Chromium
+at DPR 2, console/pageerror/requestfailed collected on every page.
+
+- **Zero console or page errors** across 32 page loads (4 views × 2 themes ×
+  4 widths). The one error logged was a deliberate `/backtest` deep-link probe
+  against `http.server`, which has no 404.html fallback the way Pages does.
+- **No horizontal page scroll** (`body.scrollWidth === clientWidth`) at
+  **320, 390, 820 and 1280px**, on all four views, in both themes. The 8-column
+  log and 9-column gate table scroll inside their own `overflow-x:auto`
+  containers (`min-width` 720px and 760px).
+- **Both themes** driven through `prefers-color-scheme`, not a class toggle.
+- Backtest renders 466 log rows, 467 `backtest` chips, 8 season rows, 7 gate
+  rows, hero `61.9%` / `466 bets · 2019–20 → 2026–27`, `--accent` resolving to
+  the sepia value in each theme, tab `aria-current` on Backtest and the document
+  title `Model Edge — Backtest`.
+- Interaction: the season picker re-scopes the KPIs and the log (2025–26 → 60
+  rows, hero `55.0%`) without touching the season table.
+- `#/method` → the new `#/backtest` link navigates and swaps the view.
+- `404.html` promotes `/model-edge/backtest` → `/model-edge/#/backtest` (and
+  `/backtest` → `/#/backtest` at a domain root) with no page errors.
+- **The other three views are unchanged** — Today, Record and Method render
+  identically off the same fixtures, verified in the same run.
+
+The exporter also mirrors the file to `site/dev-data/backtest.json`, so `?dev=1`
+exercises the view: the backtest is fixed history, so unlike the day cards there
+is nothing to invent a fixture for. It writes nothing else — `data/days/` and
+`data/ledger.json` remain the pipeline's.
