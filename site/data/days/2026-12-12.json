@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-13T00:41:44Z",
+ "generated_at": "2026-12-13T00:48:38Z",
  "injury_mode": "proxy_only",
  "bets": [],
  "near_misses": [
@@ -10,13 +10,13 @@
    "away": {
     "team_id": 2250,
     "name": "Gonzaga",
-    "conf": "Pac-12",
+    "conf": null,
     "rank": null
    },
    "home": {
     "team_id": 156,
     "name": "Creighton",
-    "conf": "Big East",
+    "conf": null,
     "rank": null
    },
    "line_home": -1.5,
@@ -37,17 +37,17 @@
    "away": {
     "team_id": 2541,
     "name": "Santa Clara",
-    "conf": "WCC",
+    "conf": null,
     "rank": null
    },
    "home": {
     "team_id": 93,
     "name": "Murray St",
-    "conf": "MVC",
+    "conf": null,
     "rank": null
    },
    "line_home": -4.5,
-   "book": "consensus(8)",
+   "book": "consensus(9)",
    "model_margin_home": -0.2,
    "edge": -4.7,
    "side": "away",
@@ -76,55 +76,18 @@
    ]
   },
   {
-   "game_id": 401911462,
-   "tip_et": "2026-12-12T22:00:00-05:00",
-   "away": {
-    "team_id": 2534,
-    "name": "Sam Houston",
-    "conf": "CUSA",
-    "rank": null
-   },
-   "home": {
-    "team_id": 2440,
-    "name": "Nevada",
-    "conf": "Mountain West",
-    "rank": null
-   },
-   "line_home": -13.5,
-   "book": "consensus(9)",
-   "model_margin_home": 10.27,
-   "edge": -3.23,
-   "side": "away",
-   "side_label": "Sam Houston +13.5",
-   "availability_term": 0.69,
-   "injuries": [
-    {
-     "team": "away",
-     "player": "Justin Begg",
-     "mpg": 26.8,
-     "status": "out",
-     "source": "proxy",
-     "note": "no report; 26.8 mpg and did not play the team's previous game"
-    }
-   ],
-   "failed": [
-    "spread>12",
-    "gate"
-   ]
-  },
-  {
    "game_id": 401929007,
    "tip_et": "2026-12-12T23:59:00-05:00",
    "away": {
     "team_id": 2545,
     "name": "SE Louisiana",
-    "conf": "Southland",
+    "conf": null,
     "rank": null
    },
    "home": {
     "team_id": 62,
     "name": "Hawai'i",
-    "conf": "Mountain West",
+    "conf": null,
     "rank": null
    },
    "line_home": -11.5,
@@ -146,13 +109,13 @@
    "away": {
     "team_id": 79,
     "name": "S Illinois",
-    "conf": "MVC",
+    "conf": null,
     "rank": null
    },
    "home": {
     "team_id": 2031,
     "name": "Little Rock",
-    "conf": "UAC",
+    "conf": null,
     "rank": null
    },
    "line_home": 3.5,
@@ -174,13 +137,13 @@
    "away": {
     "team_id": 43,
     "name": "Yale",
-    "conf": "Ivy",
+    "conf": null,
     "rank": null
    },
    "home": {
     "team_id": 2540,
     "name": "Santa Barbara",
-    "conf": "Big West",
+    "conf": null,
     "rank": null
    },
    "line_home": -7.5,
@@ -198,20 +161,20 @@
   }
  ],
  "slate_size": 102,
- "candidates": 11,
+ "candidates": 10,
  "meta": {
   "slate": {
    "pre_tip": 15,
-   "lined": 29,
+   "lined": 27,
    "odds": {
-    "odds_games": 44,
-    "matched": 29,
+    "odds_games": 41,
+    "matched": 27,
     "flipped": 2,
     "unmatched_name": 14,
     "no_espn_game": 0,
     "off_date": 0,
     "how": {
-     "crosswalk": 58
+     "crosswalk": 54
     },
     "unmatched": [],
     "unmatched_name_today": 0
@@ -235,7 +198,7 @@
     "torvik"
    ],
    "mode": "overlay",
-   "raw_dir": "/Users/lukemcfaul/Desktop/wbb/model-edge/.data/raw"
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
   },
   "models": {
    "fit_seasons": [
@@ -246,24 +209,28 @@
     2027
    ],
    "train_games": 24609,
-   "priced": 11,
+   "priced": 10,
    "timings_s": {
-    "bayes": 0.7,
-    "effridge": 0.2,
+    "bayes": 1.1,
+    "effridge": 0.4,
     "elo": 0.1
    }
   },
   "availability": {
    "report_checked": [],
-   "players_out": 9,
-   "gate_cleared": 2
+   "players_out": 8,
+   "gate_cleared": 1
   },
   "selection": {
    "unpriced": 0,
-   "failed": 11,
+   "failed": 10,
    "failed_no_edge": 5
   },
-  "quota": {},
-  "runtime_s": 3.9
+  "quota": {
+   "remaining": "491",
+   "last": "1",
+   "used": "9"
+  },
+  "runtime_s": 8.7
  }
 }
