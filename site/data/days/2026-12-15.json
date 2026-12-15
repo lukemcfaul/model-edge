@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T10:59:26Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401920375,
+   "tip_et": "2026-12-15T20:00:00-05:00",
+   "away": {
+    "team_id": 28,
+    "name": "UC San Diego",
+    "conf": "Big West",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2900,
+    "name": "St Thomas",
+    "conf": "Summit",
+    "rank": null
+   },
+   "line_home": -5.5,
+   "book": "consensus(8)",
+   "model_margin_home": 9.22,
+   "edge": 3.72,
+   "side": "home",
+   "side_label": "St Thomas -5.5",
+   "availability_term": 1.56,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Rahmir Barno",
+     "mpg": 28.1,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 28.1 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Treysen Eaglestaff",
+     "mpg": 25.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 25.0 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Tom Beattie",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.0 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401926872,
+   "tip_et": "2026-12-15T20:00:00-05:00",
+   "away": {
+    "team_id": 270,
+    "name": "Milwaukee",
+    "conf": "Horizon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2031,
+    "name": "Little Rock",
+    "conf": "UAC",
+    "rank": null
+   },
+   "line_home": -4.0,
+   "book": "consensus(9)",
+   "model_margin_home": 0.85,
+   "edge": -3.15,
+   "side": "away",
+   "side_label": "Milwaukee +4",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920968,
+   "tip_et": "2026-12-15T17:00:00-05:00",
+   "away": {
+    "team_id": 2453,
+    "name": "North Alabama",
+    "conf": "UAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2413,
+    "name": "Morehead St",
+    "conf": "OVC",
+    "rank": null
+   },
+   "line_home": 1.5,
+   "book": "consensus(9)",
+   "model_margin_home": 1.44,
+   "edge": 2.94,
+   "side": "home",
+   "side_label": "Morehead St +1.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920909,
+   "tip_et": "2026-12-15T19:00:00-05:00",
+   "away": {
+    "team_id": 48,
+    "name": "Delaware",
+    "conf": "CUSA",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2184,
+    "name": "Duquesne",
+    "conf": "A10",
+    "rank": null
+   },
+   "line_home": -8.0,
+   "book": "consensus(9)",
+   "model_margin_home": 5.45,
+   "edge": -2.55,
+   "side": "away",
+   "side_label": "Delaware +8",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Arness Lawson",
+     "mpg": 24.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 24.2 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922511,
+   "tip_et": "2026-12-15T20:00:00-05:00",
+   "away": {
+    "team_id": 2181,
+    "name": "Drake",
+    "conf": "MVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 339,
+    "name": "Evansville",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": 3.5,
+   "book": "consensus(9)",
+   "model_margin_home": -0.98,
+   "edge": 2.52,
+   "side": "home",
+   "side_label": "Evansville +3.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "AJ Casey",
+     "mpg": 34.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 34.5 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922512,
+   "tip_et": "2026-12-15T19:00:00-05:00",
+   "away": {
+    "team_id": 282,
+    "name": "Indiana St",
+    "conf": "MVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 82,
+    "name": "UIC",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": -11.5,
+   "book": "consensus(9)",
+   "model_margin_home": 9.01,
+   "edge": -2.49,
+   "side": "away",
+   "side_label": "Indiana St +11.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401924885,
+   "tip_et": "2026-12-15T17:00:00-05:00",
+   "away": {
+    "team_id": 2561,
+    "name": "Siena",
+    "conf": "Metro",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2405,
+    "name": "Monmouth",
+    "conf": "CAA",
+    "rank": null
+   },
+   "line_home": 6.5,
+   "book": "consensus(9)",
+   "model_margin_home": -4.07,
+   "edge": 2.43,
+   "side": "home",
+   "side_label": "Monmouth +6.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Jakai Sanders",
+     "mpg": 20.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 20.3 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 45,
+ "candidates": 15,
+ "meta": {
+  "slate": {
+   "pre_tip": 45,
+   "lined": 34,
+   "odds": {
+    "odds_games": 35,
+    "matched": 34,
+    "flipped": 0,
+    "unmatched_name": 1,
+    "no_espn_game": 0,
+    "off_date": 0,
+    "how": {
+     "exact": 30,
+     "crosswalk": 36,
+     "fuzzy": 2
+    },
+    "unmatched": [
+     "Seattle Redhawks"
+    ],
+    "unmatched_name_today": 1
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24728,
+   "priced": 15,
+   "timings_s": {
+    "bayes": 1.4,
+    "effridge": 0.5,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 10,
+   "gate_cleared": 1
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 14,
+   "failed_no_edge": 8
+  },
+  "quota": {
+   "remaining": "489",
+   "last": "1",
+   "used": "11"
+  },
+  "runtime_s": 22.3
+ }
+}
