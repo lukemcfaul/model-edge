@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T06:46:18Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401928816,
+   "tip_et": "2026-12-16T19:00:00-05:00",
+   "away": {
+    "team_id": 2473,
+    "name": "Oakland",
+    "conf": "Horizon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2649,
+    "name": "Toledo",
+    "conf": "MAC",
+    "rank": null
+   },
+   "line_home": -5.0,
+   "book": "consensus(9)",
+   "model_margin_home": 9.72,
+   "edge": 4.72,
+   "side": "home",
+   "side_label": "Toledo -5",
+   "availability_term": 0.89,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Camden Thompson",
+     "mpg": 21.6,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.6 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401922256,
+   "tip_et": "2026-12-16T18:00:00-05:00",
+   "away": {
+    "team_id": 2011,
+    "name": "Alabama St",
+    "conf": "SWAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2697,
+    "name": "West Florida",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "line_home": -4.0,
+   "book": "consensus(6)",
+   "model_margin_home": 9.36,
+   "edge": 5.36,
+   "side": "home",
+   "side_label": "West Florida -4",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401917576,
+   "tip_et": "2026-12-16T21:00:00-05:00",
+   "away": {
+    "team_id": 2501,
+    "name": "Portland",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 254,
+    "name": "Utah",
+    "conf": "Big 12",
+    "rank": null
+   },
+   "line_home": -11.5,
+   "book": "consensus(9)",
+   "model_margin_home": 8.96,
+   "edge": -2.54,
+   "side": "away",
+   "side_label": "Portland +11.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401924708,
+   "tip_et": "2026-12-16T18:00:00-05:00",
+   "away": {
+    "team_id": 2450,
+    "name": "Norfolk St",
+    "conf": "MEAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 171,
+    "name": "Columbia",
+    "conf": "Ivy",
+    "rank": null
+   },
+   "line_home": -11.5,
+   "book": "consensus(6)",
+   "model_margin_home": 13.74,
+   "edge": 2.24,
+   "side": "home",
+   "side_label": "Columbia -11.5",
+   "availability_term": -0.88,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Mason Ritter",
+     "mpg": 26.1,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 26.1 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Keon Mitchell",
+     "mpg": 21.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.0 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911055,
+   "tip_et": "2026-12-16T19:00:00-05:00",
+   "away": {
+    "team_id": 193,
+    "name": "Miami OH",
+    "conf": "MAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 189,
+    "name": "Bowling Green",
+    "conf": "MAC",
+    "rank": null
+   },
+   "line_home": 2.5,
+   "book": "consensus(8)",
+   "model_margin_home": -0.26,
+   "edge": 2.24,
+   "side": "home",
+   "side_label": "Bowling Green +2.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911054,
+   "tip_et": "2026-12-16T19:00:00-05:00",
+   "away": {
+    "team_id": 195,
+    "name": "Ohio",
+    "conf": "MAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2050,
+    "name": "Ball State",
+    "conf": "MAC",
+    "rank": null
+   },
+   "line_home": 4.5,
+   "book": "consensus(9)",
+   "model_margin_home": -2.28,
+   "edge": 2.22,
+   "side": "home",
+   "side_label": "Ball State +4.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920242,
+   "tip_et": "2026-12-16T18:30:00-05:00",
+   "away": {
+    "team_id": 159,
+    "name": "Dartmouth",
+    "conf": "Ivy",
+    "rank": null
+   },
+   "home": {
+    "team_id": 218,
+    "name": "Temple",
+    "conf": "American",
+    "rank": null
+   },
+   "line_home": -10.0,
+   "book": "consensus(9)",
+   "model_margin_home": 7.79,
+   "edge": -2.21,
+   "side": "away",
+   "side_label": "Dartmouth +10",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911950,
+   "tip_et": "2026-12-16T20:30:00-05:00",
+   "away": {
+    "team_id": 2348,
+    "name": "Louisiana Tech",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2653,
+    "name": "Troy",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "line_home": 2.5,
+   "book": "consensus(9)",
+   "model_margin_home": -0.3,
+   "edge": 2.2,
+   "side": "home",
+   "side_label": "Troy +2.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401906766,
+   "tip_et": "2026-12-16T19:00:00-05:00",
+   "away": {
+    "team_id": 333,
+    "name": "Alabama",
+    "conf": "SEC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 58,
+    "name": "South Florida",
+    "conf": "American",
+    "rank": null
+   },
+   "line_home": 7.5,
+   "book": "consensus(9)",
+   "model_margin_home": -5.39,
+   "edge": 2.11,
+   "side": "home",
+   "side_label": "South Florida +7.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922236,
+   "tip_et": "2026-12-16T19:00:00-05:00",
+   "away": {
+    "team_id": 2427,
+    "name": "UNC Asheville",
+    "conf": "Big South",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2511,
+    "name": "Queens",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "line_home": -9.0,
+   "book": "consensus(6)",
+   "model_margin_home": 6.93,
+   "edge": -2.07,
+   "side": "away",
+   "side_label": "UNC Asheville +9",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 53,
+ "candidates": 21,
+ "meta": {
+  "slate": {
+   "pre_tip": 53,
+   "lined": 43,
+   "odds": {
+    "odds_games": 44,
+    "matched": 43,
+    "flipped": 0,
+    "unmatched_name": 1,
+    "no_espn_game": 0,
+    "off_date": 0,
+    "how": {
+     "exact": 39,
+     "crosswalk": 47
+    },
+    "unmatched": [
+     "Tenn-Martin Skyhawks"
+    ],
+    "unmatched_name_today": 1
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24739,
+   "priced": 21,
+   "timings_s": {
+    "bayes": 1.7,
+    "effridge": 0.6,
+    "elo": 0.2
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 19,
+   "gate_cleared": 7
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 20,
+   "failed_no_edge": 11
+  },
+  "quota": {
+   "remaining": "488",
+   "last": "1",
+   "used": "12"
+  },
+  "runtime_s": 6.8
+ }
+}

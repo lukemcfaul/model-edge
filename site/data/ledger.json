@@ -1,10 +1,29 @@
 {
  "record": {
-  "wins": 0,
+  "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "units": 0.0
+  "units": 0.909
  },
- "by_season": {},
- "bets": []
+ "by_season": {
+  "2027": {
+   "wins": 1,
+   "losses": 0,
+   "pushes": 0,
+   "units": 0.909
+  }
+ },
+ "bets": [
+  {
+   "date": "2026-12-15",
+   "game_id": 401920375,
+   "side_label": "St Thomas -5.5",
+   "line_home": -5.5,
+   "edge": 3.72,
+   "final_home": 81,
+   "final_away": 63,
+   "result": "win",
+   "units": 0.909
+  }
+ ]
 }
