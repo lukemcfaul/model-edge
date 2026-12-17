@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T18:36:35Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401921163,
+   "tip_et": "2026-12-17T20:00:00-05:00",
+   "away": {
+    "team_id": 2448,
+    "name": "NC A&T",
+    "conf": "CAA",
+    "rank": null
+   },
+   "home": {
+    "team_id": 47,
+    "name": "Howard",
+    "conf": "MEAC",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "consensus(7)",
+   "model_margin_home": 4.05,
+   "edge": -2.45,
+   "side": "away",
+   "side_label": "NC A&T +6.5",
+   "availability_term": 0.07,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Ponce James",
+     "mpg": 29.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 29.5 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Alex Cotton",
+     "mpg": 26.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 26.5 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401924782,
+   "tip_et": "2026-12-17T19:00:00-05:00",
+   "away": {
+    "team_id": 2363,
+    "name": "Manhattan",
+    "conf": "Metro",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2681,
+    "name": "Wagner",
+    "conf": "NEC",
+    "rank": null
+   },
+   "line_home": -2.5,
+   "book": "consensus(7)",
+   "model_margin_home": 4.77,
+   "edge": 2.27,
+   "side": "home",
+   "side_label": "Wagner -2.5",
+   "availability_term": 0.79,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Ben Pearce",
+     "mpg": 32.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 32.2 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  }
+ ],
+ "slate_size": 18,
+ "candidates": 6,
+ "meta": {
+  "slate": {
+   "pre_tip": 18,
+   "lined": 12,
+   "odds": {
+    "odds_games": 17,
+    "matched": 12,
+    "flipped": 0,
+    "unmatched_name": 3,
+    "no_espn_game": 2,
+    "off_date": 0,
+    "how": {
+     "crosswalk": 9,
+     "exact": 14,
+     "fuzzy": 1
+    },
+    "unmatched": [
+     "Grambling St Tigers",
+     "Nicholls St Colonels"
+    ],
+    "unmatched_name_today": 2
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24818,
+   "priced": 6,
+   "timings_s": {
+    "bayes": 1.2,
+    "effridge": 0.4,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 5,
+   "gate_cleared": 2
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 6,
+   "failed_no_edge": 4
+  },
+  "quota": {
+   "remaining": "487",
+   "last": "1",
+   "used": "13"
+  },
+  "runtime_s": 6.2
+ }
+}

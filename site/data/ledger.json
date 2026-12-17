@@ -1,16 +1,16 @@
 {
  "record": {
   "wins": 1,
-  "losses": 0,
+  "losses": 1,
   "pushes": 0,
-  "units": 0.909
+  "units": -0.091
  },
  "by_season": {
   "2027": {
    "wins": 1,
-   "losses": 0,
+   "losses": 1,
    "pushes": 0,
-   "units": 0.909
+   "units": -0.091
   }
  },
  "bets": [
@@ -24,6 +24,17 @@
    "final_away": 63,
    "result": "win",
    "units": 0.909
+  },
+  {
+   "date": "2026-12-16",
+   "game_id": 401928816,
+   "side_label": "Toledo -5",
+   "line_home": -5.0,
+   "edge": 4.72,
+   "final_home": 84,
+   "final_away": 83,
+   "result": "loss",
+   "units": -1.0
   }
  ]
 }
