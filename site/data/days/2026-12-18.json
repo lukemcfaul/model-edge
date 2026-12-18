@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T18:20:08Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401929626,
+   "tip_et": "2026-12-18T22:00:00-05:00",
+   "away": {
+    "team_id": 167,
+    "name": "New Mexico",
+    "conf": "Mountain West",
+    "rank": null
+   },
+   "home": {
+    "team_id": 300,
+    "name": "UC Irvine",
+    "conf": "Big West",
+    "rank": null
+   },
+   "line_home": 4.5,
+   "book": "consensus(9)",
+   "model_margin_home": -0.76,
+   "edge": 3.74,
+   "side": "home",
+   "side_label": "UC Irvine +4.5",
+   "availability_term": 1.3,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Hudson Mayes",
+     "mpg": 26.7,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 26.7 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401920562,
+   "tip_et": "2026-12-18T19:00:00-05:00",
+   "away": {
+    "team_id": 2458,
+    "name": "N Colorado",
+    "conf": "Big Sky",
+    "rank": null
+   },
+   "home": {
+    "team_id": 232,
+    "name": "Charleston",
+    "conf": "CAA",
+    "rank": null
+   },
+   "line_home": -12.5,
+   "book": "consensus(9)",
+   "model_margin_home": 9.75,
+   "edge": -2.75,
+   "side": "away",
+   "side_label": "N Colorado +12.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Eli Ellis",
+     "mpg": 20.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 20.5 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "spread>12",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922035,
+   "tip_et": "2026-12-18T21:00:00-05:00",
+   "away": {
+    "team_id": 2492,
+    "name": "Pepperdine",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 149,
+    "name": "Montana",
+    "conf": "Big Sky",
+    "rank": null
+   },
+   "line_home": 2.5,
+   "book": "consensus(9)",
+   "model_margin_home": 0.23,
+   "edge": 2.73,
+   "side": "home",
+   "side_label": "Montana +2.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911342,
+   "tip_et": "2026-12-18T20:30:00-05:00",
+   "away": {
+    "team_id": 2011,
+    "name": "Alabama St",
+    "conf": "SWAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2005,
+    "name": "Air Force",
+    "conf": "Mountain West",
+    "rank": null
+   },
+   "line_home": -10.0,
+   "book": "consensus(7)",
+   "model_margin_home": 7.56,
+   "edge": -2.44,
+   "side": "away",
+   "side_label": "Alabama St +10",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922514,
+   "tip_et": "2026-12-18T20:00:00-05:00",
+   "away": {
+    "team_id": 2057,
+    "name": "Belmont",
+    "conf": "MVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 71,
+    "name": "Bradley",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": 2.5,
+   "book": "consensus(9)",
+   "model_margin_home": -4.78,
+   "edge": -2.28,
+   "side": "away",
+   "side_label": "Belmont -2.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Dietrich Richardson",
+     "mpg": 25.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 25.0 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Noah Williams",
+     "mpg": 24.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 24.2 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920419,
+   "tip_et": "2026-12-18T20:00:00-05:00",
+   "away": {
+    "team_id": 2272,
+    "name": "High Point",
+    "conf": "Big South",
+    "rank": null
+   },
+   "home": {
+    "team_id": 99,
+    "name": "LSU",
+    "conf": "SEC",
+    "rank": 5
+   },
+   "line_home": -7.5,
+   "book": "consensus(7)",
+   "model_margin_home": 9.75,
+   "edge": 2.25,
+   "side": "home",
+   "side_label": "LSU -7.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401925946,
+   "tip_et": "2026-12-18T20:00:00-05:00",
+   "away": {
+    "team_id": 3101,
+    "name": "Utah Tech",
+    "conf": "Big Sky",
+    "rank": null
+   },
+   "home": {
+    "team_id": 27,
+    "name": "UC Riverside",
+    "conf": "Big West",
+    "rank": null
+   },
+   "line_home": -4.5,
+   "book": "consensus(9)",
+   "model_margin_home": 2.29,
+   "edge": -2.21,
+   "side": "away",
+   "side_label": "Utah Tech +4.5",
+   "availability_term": -0.89,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Tyus Parrish-Tillman",
+     "mpg": 29.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 29.5 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  }
+ ],
+ "slate_size": 41,
+ "candidates": 23,
+ "meta": {
+  "slate": {
+   "pre_tip": 38,
+   "lined": 32,
+   "odds": {
+    "odds_games": 81,
+    "matched": 32,
+    "flipped": 1,
+    "unmatched_name": 2,
+    "no_espn_game": 2,
+    "off_date": 0,
+    "how": {
+     "crosswalk": 32,
+     "exact": 30,
+     "fuzzy": 2
+    },
+    "unmatched": [],
+    "unmatched_name_today": 0
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24832,
+   "priced": 23,
+   "timings_s": {
+    "bayes": 1.3,
+    "effridge": 0.4,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 15,
+   "gate_cleared": 5
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 22,
+   "failed_no_edge": 16
+  },
+  "quota": {
+   "remaining": "486",
+   "last": "1",
+   "used": "14"
+  },
+  "runtime_s": 5.0
+ }
+}
