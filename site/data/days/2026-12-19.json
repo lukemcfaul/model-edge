@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T17:49:55Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401917909,
+   "tip_et": "2026-12-19T14:00:00-05:00",
+   "away": {
+    "team_id": 2697,
+    "name": "West Florida",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2698,
+    "name": "West Georgia",
+    "conf": "UAC",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "consensus(7)",
+   "model_margin_home": 0.5,
+   "edge": -6.0,
+   "side": "away",
+   "side_label": "West Florida +6.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921761,
+   "tip_et": "2026-12-19T19:00:00-05:00",
+   "away": {
+    "team_id": 2534,
+    "name": "Sam Houston",
+    "conf": "CUSA",
+    "rank": null
+   },
+   "home": {
+    "team_id": 254,
+    "name": "Utah",
+    "conf": "Big 12",
+    "rank": null
+   },
+   "line_home": -5.5,
+   "book": "consensus(9)",
+   "model_margin_home": 0.58,
+   "edge": -4.92,
+   "side": "away",
+   "side_label": "Sam Houston +5.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921247,
+   "tip_et": "2026-12-19T14:00:00-05:00",
+   "away": {
+    "team_id": 2506,
+    "name": "Presbyterian",
+    "conf": "Big South",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2426,
+    "name": "Navy",
+    "conf": "Patriot",
+    "rank": null
+   },
+   "line_home": 4.5,
+   "book": "consensus(7)",
+   "model_margin_home": -0.42,
+   "edge": 4.08,
+   "side": "home",
+   "side_label": "Navy +4.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920353,
+   "tip_et": "2026-12-19T16:30:00-05:00",
+   "away": {
+    "team_id": 16,
+    "name": "Sacramento St",
+    "conf": "Big West",
+    "rank": null
+   },
+   "home": {
+    "team_id": 278,
+    "name": "Fresno St",
+    "conf": "Pac-12",
+    "rank": null
+   },
+   "line_home": -6.0,
+   "book": "consensus(9)",
+   "model_margin_home": 9.78,
+   "edge": 3.78,
+   "side": "home",
+   "side_label": "Fresno St -6",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920573,
+   "tip_et": "2026-12-19T18:30:00-05:00",
+   "away": {
+    "team_id": 2752,
+    "name": "Xavier",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 269,
+    "name": "Marquette",
+    "conf": "Big East",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "consensus(9)",
+   "model_margin_home": 10.07,
+   "edge": 3.57,
+   "side": "home",
+   "side_label": "Marquette -6.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911827,
+   "tip_et": "2026-12-19T16:00:00-05:00",
+   "away": {
+    "team_id": 2717,
+    "name": "W Carolina",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 231,
+    "name": "Furman",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "line_home": -5.0,
+   "book": "consensus(9)",
+   "model_margin_home": 8.26,
+   "edge": 3.26,
+   "side": "home",
+   "side_label": "Furman -5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Luka Toews",
+     "mpg": 21.6,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.6 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401923320,
+   "tip_et": "2026-12-19T16:00:00-05:00",
+   "away": {
+    "team_id": 399,
+    "name": "UAlbany",
+    "conf": "Am. East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2182,
+    "name": "Drexel",
+    "conf": "CAA",
+    "rank": null
+   },
+   "line_home": -8.5,
+   "book": "consensus(7)",
+   "model_margin_home": 11.59,
+   "edge": 3.09,
+   "side": "home",
+   "side_label": "Drexel -8.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Panagiotis Pagonis",
+     "mpg": 28.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 28.9 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "David Simonovic",
+     "mpg": 23.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 23.0 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Abdoulaye Fall",
+     "mpg": 21.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.3 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401912714,
+   "tip_et": "2026-12-19T14:30:00-05:00",
+   "away": {
+    "team_id": 153,
+    "name": "North Carolina",
+    "conf": "ACC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 96,
+    "name": "Kentucky",
+    "conf": "SEC",
+    "rank": null
+   },
+   "line_home": -1.5,
+   "book": "consensus(9)",
+   "model_margin_home": -1.33,
+   "edge": -2.83,
+   "side": "away",
+   "side_label": "North Carolina +1.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Neo Avdalas",
+     "mpg": 23.8,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 23.8 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922237,
+   "tip_et": "2026-12-19T16:00:00-05:00",
+   "away": {
+    "team_id": 2511,
+    "name": "Queens",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2453,
+    "name": "North Alabama",
+    "conf": "UAC",
+    "rank": null
+   },
+   "line_home": 6.5,
+   "book": "consensus(7)",
+   "model_margin_home": -3.95,
+   "edge": 2.55,
+   "side": "home",
+   "side_label": "North Alabama +6.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920714,
+   "tip_et": "2026-12-19T17:00:00-05:00",
+   "away": {
+    "team_id": 2546,
+    "name": "SE Missouri",
+    "conf": "OVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 288,
+    "name": "Lipscomb",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "line_home": -4.5,
+   "book": "consensus(7)",
+   "model_margin_home": 6.82,
+   "edge": 2.32,
+   "side": "home",
+   "side_label": "Lipscomb -4.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Devyn Martin",
+     "mpg": 22.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.2 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Alonzo Clawson-Smith",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.0 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401917945,
+   "tip_et": "2026-12-19T20:00:00-05:00",
+   "away": {
+    "team_id": 2110,
+    "name": "C Arkansas",
+    "conf": "UAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 198,
+    "name": "Oral Roberts",
+    "conf": "Summit",
+    "rank": null
+   },
+   "line_home": 2.0,
+   "book": "consensus(9)",
+   "model_margin_home": 0.02,
+   "edge": 2.02,
+   "side": "home",
+   "side_label": "Oral Roberts +2",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Harry Beauchamp",
+     "mpg": 23.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 23.2 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 89,
+ "candidates": 66,
+ "meta": {
+  "slate": {
+   "pre_tip": 84,
+   "lined": 80,
+   "odds": {
+    "odds_games": 83,
+    "matched": 80,
+    "flipped": 6,
+    "unmatched_name": 3,
+    "no_espn_game": 0,
+    "off_date": 0,
+    "how": {
+     "crosswalk": 86,
+     "exact": 73,
+     "fuzzy": 1
+    },
+    "unmatched": [
+     "Appalachian St Mountaineers",
+     "Nicholls St Colonels",
+     "Seattle Redhawks"
+    ],
+    "unmatched_name_today": 3
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24864,
+   "priced": 66,
+   "timings_s": {
+    "bayes": 1.4,
+    "effridge": 0.5,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 53,
+   "gate_cleared": 13
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 66,
+   "failed_no_edge": 55
+  },
+  "quota": {
+   "remaining": "485",
+   "last": "1",
+   "used": "15"
+  },
+  "runtime_s": 6.6
+ }
+}

@@ -1,16 +1,16 @@
 {
  "record": {
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
   "pushes": 0,
-  "units": -0.091
+  "units": 0.818
  },
  "by_season": {
   "2027": {
-   "wins": 1,
+   "wins": 2,
    "losses": 1,
    "pushes": 0,
-   "units": -0.091
+   "units": 0.818
   }
  },
  "bets": [
@@ -35,6 +35,17 @@
    "final_away": 83,
    "result": "loss",
    "units": -1.0
+  },
+  {
+   "date": "2026-12-18",
+   "game_id": 401929626,
+   "side_label": "UC Irvine +4.5",
+   "line_home": 4.5,
+   "edge": 3.74,
+   "final_home": 88,
+   "final_away": 79,
+   "result": "win",
+   "units": 0.909
   }
  ]
 }
