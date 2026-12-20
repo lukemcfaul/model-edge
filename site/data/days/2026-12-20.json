@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T17:55:02Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401920243,
+   "tip_et": "2026-12-20T14:00:00-05:00",
+   "away": {
+    "team_id": 2529,
+    "name": "Sacred Heart",
+    "conf": "Metro",
+    "rank": null
+   },
+   "home": {
+    "team_id": 159,
+    "name": "Dartmouth",
+    "conf": "Ivy",
+    "rank": null
+   },
+   "line_home": -3.0,
+   "book": "consensus(9)",
+   "model_margin_home": 6.65,
+   "edge": 3.65,
+   "side": "home",
+   "side_label": "Dartmouth -3",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401929008,
+   "tip_et": "2026-12-20T22:00:00-05:00",
+   "away": {
+    "team_id": 300,
+    "name": "UC Irvine",
+    "conf": "Big West",
+    "rank": null
+   },
+   "home": {
+    "team_id": 62,
+    "name": "Hawai'i",
+    "conf": "Mountain West",
+    "rank": null
+   },
+   "line_home": -1.5,
+   "book": "consensus(9)",
+   "model_margin_home": -2.04,
+   "edge": -3.54,
+   "side": "away",
+   "side_label": "UC Irvine +1.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401923404,
+   "tip_et": "2026-12-20T13:00:00-05:00",
+   "away": {
+    "team_id": 104,
+    "name": "Boston U",
+    "conf": "Patriot",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2349,
+    "name": "UMass Lowell",
+    "conf": "Am. East",
+    "rank": null
+   },
+   "line_home": 1.5,
+   "book": "consensus(7)",
+   "model_margin_home": 1.35,
+   "edge": 2.85,
+   "side": "home",
+   "side_label": "UMass Lowell +1.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Jayden Harris",
+     "mpg": 24.1,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 24.1 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401917582,
+   "tip_et": "2026-12-20T19:00:00-05:00",
+   "away": {
+    "team_id": 301,
+    "name": "San Diego",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 9,
+    "name": "Arizona St",
+    "conf": "Big 12",
+    "rank": null
+   },
+   "line_home": -13.5,
+   "book": "consensus(9)",
+   "model_margin_home": 11.27,
+   "edge": -2.23,
+   "side": "away",
+   "side_label": "San Diego +13.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "spread>12",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401923313,
+   "tip_et": "2026-12-20T13:00:00-05:00",
+   "away": {
+    "team_id": 2363,
+    "name": "Manhattan",
+    "conf": "Metro",
+    "rank": null
+   },
+   "home": {
+    "team_id": 160,
+    "name": "New Hampshire",
+    "conf": "Am. East",
+    "rank": null
+   },
+   "line_home": -1.5,
+   "book": "consensus(7)",
+   "model_margin_home": 3.65,
+   "edge": 2.15,
+   "side": "home",
+   "side_label": "New Hampshire -1.5",
+   "availability_term": 0.67,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Ben Pearce",
+     "mpg": 32.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 32.2 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3"
+   ]
+  }
+ ],
+ "slate_size": 37,
+ "candidates": 20,
+ "meta": {
+  "slate": {
+   "pre_tip": 33,
+   "lined": 32,
+   "odds": {
+    "odds_games": 33,
+    "matched": 32,
+    "flipped": 2,
+    "unmatched_name": 1,
+    "no_espn_game": 0,
+    "off_date": 0,
+    "how": {
+     "crosswalk": 32,
+     "exact": 31,
+     "fuzzy": 1
+    },
+    "unmatched": [
+     "Army Knights"
+    ],
+    "unmatched_name_today": 1
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 24947,
+   "priced": 20,
+   "timings_s": {
+    "bayes": 1.2,
+    "effridge": 0.4,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 14,
+   "gate_cleared": 4
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 20,
+   "failed_no_edge": 15
+  },
+  "quota": {
+   "remaining": "484",
+   "last": "1",
+   "used": "16"
+  },
+  "runtime_s": 5.5
+ }
+}
