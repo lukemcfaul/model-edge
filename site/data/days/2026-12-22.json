@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T20:00:21Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401925903,
+   "tip_et": "2026-12-22T18:00:00-05:00",
+   "away": {
+    "team_id": 2450,
+    "name": "Norfolk St",
+    "conf": "MEAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2182,
+    "name": "Drexel",
+    "conf": "CAA",
+    "rank": null
+   },
+   "line_home": -7.5,
+   "book": "consensus(7)",
+   "model_margin_home": 11.84,
+   "edge": 4.34,
+   "side": "home",
+   "side_label": "Drexel -7.5",
+   "availability_term": 1.24,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Jordan Skyers",
+     "mpg": 31.1,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 31.1 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Keon Mitchell",
+     "mpg": 21.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.0 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401911833,
+   "tip_et": "2026-12-22T18:00:00-05:00",
+   "away": {
+    "team_id": 2717,
+    "name": "W Carolina",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2747,
+    "name": "Wofford",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "line_home": 0.0,
+   "book": "consensus(9)",
+   "model_margin_home": 3.3,
+   "edge": 3.3,
+   "side": "home",
+   "side_label": "Wofford PK",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Brian Sumpter",
+     "mpg": 22.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.3 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911831,
+   "tip_et": "2026-12-22T19:30:00-05:00",
+   "away": {
+    "team_id": 2382,
+    "name": "Mercer",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2635,
+    "name": "Tennessee Tech",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "line_home": -14.0,
+   "book": "consensus(9)",
+   "model_margin_home": 11.12,
+   "edge": -2.88,
+   "side": "away",
+   "side_label": "Mercer +14",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "spread>12",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401911062,
+   "tip_et": "2026-12-22T18:00:00-05:00",
+   "away": {
+    "team_id": 2084,
+    "name": "Buffalo",
+    "conf": "MAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 227,
+    "name": "Rhode Island",
+    "conf": "A10",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "consensus(9)",
+   "model_margin_home": 9.21,
+   "edge": 2.71,
+   "side": "home",
+   "side_label": "Rhode Island -6.5",
+   "availability_term": -0.83,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Jonah Hinton",
+     "mpg": 31.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 31.3 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921147,
+   "tip_et": "2026-12-22T19:00:00-05:00",
+   "away": {
+    "team_id": 2210,
+    "name": "Elon",
+    "conf": "CAA",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2515,
+    "name": "Radford",
+    "conf": "Big South",
+    "rank": null
+   },
+   "line_home": 0.0,
+   "book": "consensus(7)",
+   "model_margin_home": 2.71,
+   "edge": 2.71,
+   "side": "home",
+   "side_label": "Radford PK",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Frederik Erichsen",
+     "mpg": 26.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 26.2 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921040,
+   "tip_et": "2026-12-22T15:00:00-05:00",
+   "away": {
+    "team_id": 2296,
+    "name": "Jackson St",
+    "conf": "SWAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2348,
+    "name": "Louisiana Tech",
+    "conf": "Sun Belt",
+    "rank": null
+   },
+   "line_home": -12.5,
+   "book": "consensus(7)",
+   "model_margin_home": 14.77,
+   "edge": 2.27,
+   "side": "home",
+   "side_label": "Louisiana Tech -12.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Jay Tyler",
+     "mpg": 21.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 21.5 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "spread>12",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 87,
+ "candidates": 28,
+ "meta": {
+  "slate": {
+   "pre_tip": 70,
+   "lined": 67,
+   "odds": {
+    "odds_games": 76,
+    "matched": 67,
+    "flipped": 1,
+    "unmatched_name": 4,
+    "no_espn_game": 5,
+    "off_date": 0,
+    "how": {
+     "exact": 53,
+     "crosswalk": 81
+    },
+    "unmatched": [
+     "American Eagles",
+     "Long Beach St 49ers",
+     "Seattle Redhawks",
+     "Tenn-Martin Skyhawks"
+    ],
+    "unmatched_name_today": 4
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25028,
+   "priced": 28,
+   "timings_s": {
+    "bayes": 1.7,
+    "effridge": 0.6,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 25,
+   "gate_cleared": 9
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 27,
+   "failed_no_edge": 22
+  },
+  "quota": {
+   "remaining": "482",
+   "last": "1",
+   "used": "18"
+  },
+  "runtime_s": 5.8
+ }
+}
