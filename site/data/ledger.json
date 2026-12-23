@@ -1,16 +1,16 @@
 {
  "record": {
   "wins": 2,
-  "losses": 1,
+  "losses": 2,
   "pushes": 0,
-  "units": 0.818
+  "units": -0.182
  },
  "by_season": {
   "2027": {
    "wins": 2,
-   "losses": 1,
+   "losses": 2,
    "pushes": 0,
-   "units": 0.818
+   "units": -0.182
   }
  },
  "bets": [
@@ -46,6 +46,17 @@
    "final_away": 79,
    "result": "win",
    "units": 0.909
+  },
+  {
+   "date": "2026-12-22",
+   "game_id": 401925903,
+   "side_label": "Drexel -7.5",
+   "line_home": -7.5,
+   "edge": 4.34,
+   "final_home": 77,
+   "final_away": 73,
+   "result": "loss",
+   "units": -1.0
   }
  ]
 }

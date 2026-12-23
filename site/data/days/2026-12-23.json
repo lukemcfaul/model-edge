@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T19:41:40Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401920578,
+   "tip_et": "2026-12-23T15:00:00-05:00",
+   "away": {
+    "team_id": 46,
+    "name": "Georgetown",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 41,
+    "name": "UConn",
+    "conf": "Big East",
+    "rank": 21
+   },
+   "line_home": -13.0,
+   "book": "consensus(9)",
+   "model_margin_home": 17.85,
+   "edge": 4.85,
+   "side": "home",
+   "side_label": "UConn -13",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "spread>12",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401929173,
+   "tip_et": "2026-12-23T15:30:00-05:00",
+   "away": {
+    "team_id": 167,
+    "name": "New Mexico",
+    "conf": "Mountain West",
+    "rank": null
+   },
+   "home": {
+    "team_id": 68,
+    "name": "Boise St",
+    "conf": "Pac-12",
+    "rank": null
+   },
+   "line_home": 3.5,
+   "book": "consensus(9)",
+   "model_margin_home": 1.23,
+   "edge": 4.73,
+   "side": "home",
+   "side_label": "Boise St +3.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401917589,
+   "tip_et": "2026-12-23T18:00:00-05:00",
+   "away": {
+    "team_id": 2541,
+    "name": "Santa Clara",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 204,
+    "name": "Oregon St",
+    "conf": "Pac-12",
+    "rank": null
+   },
+   "line_home": -2.5,
+   "book": "consensus(9)",
+   "model_margin_home": 0.38,
+   "edge": -2.12,
+   "side": "away",
+   "side_label": "Santa Clara +2.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Sash Gavalyugov",
+     "mpg": 27.4,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 27.4 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 10,
+ "candidates": 5,
+ "meta": {
+  "slate": {
+   "pre_tip": 8,
+   "lined": 9,
+   "odds": {
+    "odds_games": 9,
+    "matched": 9,
+    "flipped": 1,
+    "unmatched_name": 0,
+    "no_espn_game": 0,
+    "off_date": 0,
+    "how": {
+     "crosswalk": 14,
+     "exact": 4
+    },
+    "unmatched": [],
+    "unmatched_name_today": 0
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25103,
+   "priced": 5,
+   "timings_s": {
+    "bayes": 1.5,
+    "effridge": 0.5,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 3,
+   "gate_cleared": 1
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 5,
+   "failed_no_edge": 2
+  },
+  "quota": {
+   "remaining": "481",
+   "last": "1",
+   "used": "19"
+  },
+  "runtime_s": 6.0
+ }
+}
