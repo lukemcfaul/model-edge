@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T18:34:53Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [],
+ "slate_size": 4,
+ "candidates": 0,
+ "meta": {
+  "slate": {
+   "pre_tip": 4,
+   "lined": 0,
+   "odds": {
+    "odds_games": 16,
+    "matched": 0,
+    "flipped": 0,
+    "unmatched_name": 8,
+    "no_espn_game": 3,
+    "off_date": 5,
+    "how": {},
+    "unmatched": [],
+    "unmatched_name_today": 0
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25112,
+   "priced": 0,
+   "timings_s": {}
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 0,
+   "gate_cleared": 0
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 0,
+   "failed_no_edge": 0
+  },
+  "quota": {
+   "remaining": "480",
+   "last": "1",
+   "used": "20"
+  },
+  "runtime_s": 2.3
+ }
+}
