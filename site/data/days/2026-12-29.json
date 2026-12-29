@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T20:56:33Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401918093,
+   "tip_et": "2026-12-29T18:00:00-05:00",
+   "away": {
+    "team_id": 183,
+    "name": "Syracuse",
+    "conf": "ACC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 52,
+    "name": "Florida St",
+    "conf": "ACC",
+    "rank": null
+   },
+   "line_home": 2.0,
+   "book": "consensus(9)",
+   "model_margin_home": 2.42,
+   "edge": 4.42,
+   "side": "home",
+   "side_label": "Florida St +2",
+   "availability_term": 1.12,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Gavin Doty",
+     "mpg": 27.1,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 27.1 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Shon Abaev",
+     "mpg": 26.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 26.9 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Anthony Robinson II",
+     "mpg": 25.7,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 25.7 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Sadiq White Jr.",
+     "mpg": 24.4,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 24.4 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "away",
+     "player": "Aiden Tobiason",
+     "mpg": 20.5,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 20.5 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401917594,
+   "tip_et": "2026-12-29T22:00:00-05:00",
+   "away": {
+    "team_id": 2492,
+    "name": "Pepperdine",
+    "conf": "WCC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2351,
+    "name": "LMU",
+    "conf": "WCC",
+    "rank": null
+   },
+   "line_home": 2.5,
+   "book": "consensus(9)",
+   "model_margin_home": 0.53,
+   "edge": 3.03,
+   "side": "home",
+   "side_label": "LMU +2.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401924864,
+   "tip_et": "2026-12-29T19:00:00-05:00",
+   "away": {
+    "team_id": 2514,
+    "name": "Quinnipiac",
+    "conf": "Metro",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2520,
+    "name": "Rider",
+    "conf": "Metro",
+    "rank": null
+   },
+   "line_home": 6.5,
+   "book": "consensus(9)",
+   "model_margin_home": -3.62,
+   "edge": 2.88,
+   "side": "home",
+   "side_label": "Rider +6.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401918094,
+   "tip_et": "2026-12-29T20:00:00-05:00",
+   "away": {
+    "team_id": 152,
+    "name": "NC State",
+    "conf": "ACC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2390,
+    "name": "Miami",
+    "conf": "ACC",
+    "rank": 18
+   },
+   "line_home": -8.5,
+   "book": "consensus(9)",
+   "model_margin_home": 11.17,
+   "edge": 2.67,
+   "side": "home",
+   "side_label": "Miami -8.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922525,
+   "tip_et": "2026-12-29T21:00:00-05:00",
+   "away": {
+    "team_id": 2674,
+    "name": "Valparaiso",
+    "conf": "MVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 71,
+    "name": "Bradley",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": 6.5,
+   "book": "consensus(9)",
+   "model_margin_home": -4.31,
+   "edge": 2.19,
+   "side": "home",
+   "side_label": "Bradley +6.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Dietrich Richardson",
+     "mpg": 25.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 25.0 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Josh Ibukunoluwa",
+     "mpg": 24.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 24.9 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 77,
+ "candidates": 21,
+ "meta": {
+  "slate": {
+   "pre_tip": 67,
+   "lined": 52,
+   "odds": {
+    "odds_games": 97,
+    "matched": 52,
+    "flipped": 0,
+    "unmatched_name": 29,
+    "no_espn_game": 15,
+    "off_date": 1,
+    "how": {
+     "crosswalk": 58,
+     "exact": 44,
+     "fuzzy": 2
+    },
+    "unmatched": [
+     "Seattle Redhawks"
+    ],
+    "unmatched_name_today": 1
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25123,
+   "priced": 21,
+   "timings_s": {
+    "bayes": 1.3,
+    "effridge": 0.5,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 20,
+   "gate_cleared": 6
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 20,
+   "failed_no_edge": 16
+  },
+  "quota": {
+   "remaining": "478",
+   "last": "1",
+   "used": "22"
+  },
+  "runtime_s": 5.0
+ }
+}
