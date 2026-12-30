@@ -1,16 +1,16 @@
 {
  "record": {
-  "wins": 2,
+  "wins": 3,
   "losses": 2,
   "pushes": 0,
-  "units": -0.182
+  "units": 0.727
  },
  "by_season": {
   "2027": {
-   "wins": 2,
+   "wins": 3,
    "losses": 2,
    "pushes": 0,
-   "units": -0.182
+   "units": 0.727
   }
  },
  "bets": [
@@ -57,6 +57,17 @@
    "final_away": 73,
    "result": "loss",
    "units": -1.0
+  },
+  {
+   "date": "2026-12-29",
+   "game_id": 401918093,
+   "side_label": "Florida St +2",
+   "line_home": 2.0,
+   "edge": 4.42,
+   "final_home": 67,
+   "final_away": 53,
+   "result": "win",
+   "units": 0.909
   }
  ]
 }

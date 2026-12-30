@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T20:25:18Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401911838,
+   "tip_et": "2026-12-30T18:00:00-05:00",
+   "away": {
+    "team_id": 2635,
+    "name": "Tennessee Tech",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2747,
+    "name": "Wofford",
+    "conf": "SoCon",
+    "rank": null
+   },
+   "line_home": 10.5,
+   "book": "consensus(9)",
+   "model_margin_home": -5.6,
+   "edge": 4.9,
+   "side": "home",
+   "side_label": "Wofford +10.5",
+   "availability_term": 0.9,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Caleb Sanders",
+     "mpg": 28.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 28.2 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Brian Sumpter",
+     "mpg": 22.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.3 mpg and did not play the team's previous game"
+    }
+   ]
+  },
+  {
+   "game_id": 401927337,
+   "tip_et": "2026-12-30T19:00:00-05:00",
+   "away": {
+    "team_id": 227,
+    "name": "Rhode Island",
+    "conf": "A10",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2603,
+    "name": "Saint Joseph's",
+    "conf": "A10",
+    "rank": null
+   },
+   "line_home": -6.5,
+   "book": "consensus(9)",
+   "model_margin_home": 3.07,
+   "edge": -3.43,
+   "side": "away",
+   "side_label": "Rhode Island +6.5",
+   "availability_term": -0.3,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Jonah Hinton",
+     "mpg": 31.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 31.3 mpg and did not play the team's previous game"
+    },
+    {
+     "team": "home",
+     "player": "Jaiden Glover-Toscano",
+     "mpg": 28.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 28.9 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401919216,
+   "tip_et": "2026-12-30T18:00:00-05:00",
+   "away": {
+    "team_id": 2459,
+    "name": "N Illinois",
+    "conf": "Horizon",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2754,
+    "name": "Youngstown St",
+    "conf": "Horizon",
+    "rank": null
+   },
+   "line_home": 2.5,
+   "book": "consensus(9)",
+   "model_margin_home": 0.92,
+   "edge": 3.42,
+   "side": "home",
+   "side_label": "Youngstown St +2.5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Trevor Polite",
+     "mpg": 22.9,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.9 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922245,
+   "tip_et": "2026-12-30T20:00:00-05:00",
+   "away": {
+    "team_id": 56,
+    "name": "Stetson",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2031,
+    "name": "Little Rock",
+    "conf": "UAC",
+    "rank": null
+   },
+   "line_home": -8.5,
+   "book": "consensus(7)",
+   "model_margin_home": 5.44,
+   "edge": -3.06,
+   "side": "away",
+   "side_label": "Stetson +8.5",
+   "availability_term": 0.61,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Sean Morgan",
+     "mpg": 20.3,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 20.3 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401921248,
+   "tip_et": "2026-12-30T16:00:00-05:00",
+   "away": {
+    "team_id": 322,
+    "name": "Lafayette",
+    "conf": "Patriot",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2426,
+    "name": "Navy",
+    "conf": "Patriot",
+    "rank": null
+   },
+   "line_home": 1.0,
+   "book": "consensus(7)",
+   "model_margin_home": 1.81,
+   "edge": 2.81,
+   "side": "home",
+   "side_label": "Navy +1",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401920580,
+   "tip_et": "2026-12-30T16:00:00-05:00",
+   "away": {
+    "team_id": 2550,
+    "name": "Seton Hall",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 305,
+    "name": "DePaul",
+    "conf": "Big East",
+    "rank": null
+   },
+   "line_home": -5.0,
+   "book": "consensus(9)",
+   "model_margin_home": 2.84,
+   "edge": -2.16,
+   "side": "away",
+   "side_label": "Seton Hall +5",
+   "availability_term": 0.0,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Simeon Wilcher",
+     "mpg": 22.0,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 22.0 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 51,
+ "candidates": 32,
+ "meta": {
+  "slate": {
+   "pre_tip": 43,
+   "lined": 38,
+   "odds": {
+    "odds_games": 76,
+    "matched": 38,
+    "flipped": 0,
+    "unmatched_name": 28,
+    "no_espn_game": 9,
+    "off_date": 1,
+    "how": {
+     "fuzzy": 1,
+     "crosswalk": 47,
+     "exact": 28
+    },
+    "unmatched": [
+     "American Eagles",
+     "Army Knights",
+     "Tenn-Martin Skyhawks"
+    ],
+    "unmatched_name_today": 3
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25178,
+   "priced": 32,
+   "timings_s": {
+    "bayes": 1.7,
+    "effridge": 0.6,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 33,
+   "gate_cleared": 13
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 30,
+   "failed_no_edge": 26
+  },
+  "quota": {
+   "remaining": "477",
+   "last": "1",
+   "used": "23"
+  },
+  "runtime_s": 7.5
+ }
+}
