@@ -1,16 +1,16 @@
 {
  "record": {
-  "wins": 3,
-  "losses": 2,
+  "wins": 4,
+  "losses": 3,
   "pushes": 0,
-  "units": 0.727
+  "units": 0.636
  },
  "by_season": {
   "2027": {
-   "wins": 3,
-   "losses": 2,
+   "wins": 4,
+   "losses": 3,
    "pushes": 0,
-   "units": 0.727
+   "units": 0.636
   }
  },
  "bets": [
@@ -68,6 +68,28 @@
    "final_away": 53,
    "result": "win",
    "units": 0.909
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": 401911838,
+   "side_label": "Wofford +10.5",
+   "line_home": 10.5,
+   "edge": 4.9,
+   "final_home": 79,
+   "final_away": 81,
+   "result": "win",
+   "units": 0.909
+  },
+  {
+   "date": "2026-12-30",
+   "game_id": 401927337,
+   "side_label": "Rhode Island +6.5",
+   "line_home": -6.5,
+   "edge": -3.43,
+   "final_home": 75,
+   "final_away": 62,
+   "result": "loss",
+   "units": -1.0
   }
  ]
 }

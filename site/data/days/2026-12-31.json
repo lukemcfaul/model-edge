@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T20:40:38Z",
+ "injury_mode": "proxy_only",
+ "bets": [
+  {
+   "game_id": 401905605,
+   "tip_et": "2026-12-31T18:00:00-05:00",
+   "away": {
+    "team_id": 98,
+    "name": "Western KY",
+    "conf": "CUSA",
+    "rank": null
+   },
+   "home": {
+    "team_id": 338,
+    "name": "Kennesaw St",
+    "conf": "CUSA",
+    "rank": null
+   },
+   "line_home": 2.0,
+   "book": "consensus(9)",
+   "model_margin_home": 3.66,
+   "edge": 5.66,
+   "side": "home",
+   "side_label": "Kennesaw St +2",
+   "availability_term": 1.35,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Teagan Moore",
+     "mpg": 28.2,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 28.2 mpg and did not play the team's previous game"
+    }
+   ]
+  }
+ ],
+ "near_misses": [
+  {
+   "game_id": 401920582,
+   "tip_et": "2026-12-31T17:00:00-05:00",
+   "away": {
+    "team_id": 269,
+    "name": "Marquette",
+    "conf": "Big East",
+    "rank": null
+   },
+   "home": {
+    "team_id": 156,
+    "name": "Creighton",
+    "conf": "Big East",
+    "rank": null
+   },
+   "line_home": -2.0,
+   "book": "consensus(9)",
+   "model_margin_home": -1.25,
+   "edge": -3.25,
+   "side": "away",
+   "side_label": "Marquette +2",
+   "availability_term": 1.09,
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Nigel James Jr.",
+     "mpg": 25.8,
+     "status": "out",
+     "source": "proxy",
+     "note": "no report; 25.8 mpg and did not play the team's previous game"
+    }
+   ],
+   "failed": [
+    "gate"
+   ]
+  },
+  {
+   "game_id": 401922259,
+   "tip_et": "2026-12-31T16:00:00-05:00",
+   "away": {
+    "team_id": 2198,
+    "name": "E Kentucky",
+    "conf": "UAC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2697,
+    "name": "West Florida",
+    "conf": "Atlantic Sun",
+    "rank": null
+   },
+   "line_home": 0.0,
+   "book": "consensus(7)",
+   "model_margin_home": 2.39,
+   "edge": 2.39,
+   "side": "home",
+   "side_label": "West Florida PK",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "edge<3",
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 47,
+ "candidates": 22,
+ "meta": {
+  "slate": {
+   "pre_tip": 26,
+   "lined": 36,
+   "odds": {
+    "odds_games": 47,
+    "matched": 36,
+    "flipped": 0,
+    "unmatched_name": 9,
+    "no_espn_game": 1,
+    "off_date": 1,
+    "how": {
+     "exact": 36,
+     "crosswalk": 35,
+     "fuzzy": 1
+    },
+    "unmatched": [
+     "Cal Baptist Lancers",
+     "Long Beach St 49ers"
+    ],
+    "unmatched_name_today": 2
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25221,
+   "priced": 22,
+   "timings_s": {
+    "bayes": 1.2,
+    "effridge": 0.4,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 18,
+   "gate_cleared": 7
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 21,
+   "failed_no_edge": 19
+  },
+  "quota": {
+   "remaining": "476",
+   "last": "1",
+   "used": "24"
+  },
+  "runtime_s": 5.0
+ }
+}
