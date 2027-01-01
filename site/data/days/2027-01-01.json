@@ -1,0 +1,109 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T20:59:29Z",
+ "injury_mode": "proxy_only",
+ "bets": [],
+ "near_misses": [
+  {
+   "game_id": 401922527,
+   "tip_et": "2027-01-01T17:00:00-05:00",
+   "away": {
+    "team_id": 82,
+    "name": "UIC",
+    "conf": "MVC",
+    "rank": null
+   },
+   "home": {
+    "team_id": 2057,
+    "name": "Belmont",
+    "conf": "MVC",
+    "rank": null
+   },
+   "line_home": 1.5,
+   "book": "consensus(9)",
+   "model_margin_home": 2.34,
+   "edge": 3.84,
+   "side": "home",
+   "side_label": "Belmont +1.5",
+   "availability_term": 0.0,
+   "injuries": [],
+   "failed": [
+    "gate"
+   ]
+  }
+ ],
+ "slate_size": 13,
+ "candidates": 4,
+ "meta": {
+  "slate": {
+   "pre_tip": 6,
+   "lined": 12,
+   "odds": {
+    "odds_games": 54,
+    "matched": 12,
+    "flipped": 0,
+    "unmatched_name": 26,
+    "no_espn_game": 16,
+    "off_date": 0,
+    "how": {
+     "crosswalk": 12,
+     "exact": 12
+    },
+    "unmatched": [],
+    "unmatched_name_today": 0
+   }
+  },
+  "lake": {
+   "seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "overlay": [
+    "cbbd",
+    "crosswalk",
+    "espn_api",
+    "lines",
+    "ratings",
+    "recruiting",
+    "torvik"
+   ],
+   "mode": "overlay",
+   "raw_dir": "/home/runner/work/model-edge/model-edge/.data/raw"
+  },
+  "models": {
+   "fit_seasons": [
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ],
+   "train_games": 25262,
+   "priced": 4,
+   "timings_s": {
+    "bayes": 1.7,
+    "effridge": 0.6,
+    "elo": 0.1
+   }
+  },
+  "availability": {
+   "report_checked": [],
+   "players_out": 2,
+   "gate_cleared": 0
+  },
+  "selection": {
+   "unpriced": 0,
+   "failed": 4,
+   "failed_no_edge": 3
+  },
+  "quota": {
+   "remaining": "499",
+   "last": "1",
+   "used": "1"
+  },
+  "runtime_s": 7.2
+ }
+}

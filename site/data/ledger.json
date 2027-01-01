@@ -1,16 +1,16 @@
 {
  "record": {
   "wins": 4,
-  "losses": 3,
+  "losses": 4,
   "pushes": 0,
-  "units": 0.636
+  "units": -0.364
  },
  "by_season": {
   "2027": {
    "wins": 4,
-   "losses": 3,
+   "losses": 4,
    "pushes": 0,
-   "units": 0.636
+   "units": -0.364
   }
  },
  "bets": [
@@ -88,6 +88,17 @@
    "edge": -3.43,
    "final_home": 75,
    "final_away": 62,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "date": "2026-12-31",
+   "game_id": 401905605,
+   "side_label": "Kennesaw St +2",
+   "line_home": 2.0,
+   "edge": 5.66,
+   "final_home": 61,
+   "final_away": 65,
    "result": "loss",
    "units": -1.0
   }
